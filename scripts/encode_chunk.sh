@@ -15,7 +15,7 @@ fi
 ffmpeg -y \
   -framerate "${FPS}" \
   -start_number 0 \
-  -i "${FRAMES_DIR}/frame_%06d.png" \
+  -i "${FRAMES_DIR}/frame_%06d.jpg" \
   -c:v libx264 \
   -preset medium \
   -crf 14 \

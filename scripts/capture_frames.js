@@ -40,7 +40,7 @@ function startStaticServer(rootDir) {
 async function main() {
   const chunkId = process.env.CHUNK_ID || '01';
   const chunkStart = parseFloat(process.env.CHUNK_START || '0');
-  const chunkEnd = parseFloat(process.env.CHUNK_END || '60');
+  const chunkEnd = parseFloat(process.env.CHUNK_END || '30.5');
   const fps = parseInt(process.env.FPS || '30', 10);
 
   const projectRoot = path.resolve(__dirname, '..');
@@ -88,10 +88,11 @@ async function main() {
         window.setFrame(timeSec);
       }, t);
 
-      const frameName = `frame_${String(i).padStart(6, '0')}.png`;
+      const frameName = `frame_${String(i).padStart(6, '0')}.jpg`;
       await page.screenshot({
         path: path.join(outDir, frameName),
-        type: 'png',
+        type: 'jpeg',
+        quality: 95,
       });
 
       if ((i + 1) % 150 === 0 || i + 1 === totalFrames) {
