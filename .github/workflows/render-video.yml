@@ -34,31 +34,111 @@ jobs:
   render-chunk:
     name: Render Chunk ${{ matrix.chunk.id }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
         chunk:
-          - { id: "01", start: "0", end: "30.5" }
-          - { id: "02", start: "30.5", end: "61" }
-          - { id: "03", start: "61", end: "91.5" }
-          - { id: "04", start: "91.5", end: "122" }
-          - { id: "05", start: "122", end: "152.5" }
-          - { id: "06", start: "152.5", end: "183" }
-          - { id: "07", start: "183", end: "213.5" }
-          - { id: "08", start: "213.5", end: "244" }
-          - { id: "09", start: "244", end: "274.5" }
-          - { id: "10", start: "274.5", end: "305" }
-          - { id: "11", start: "305", end: "335.5" }
-          - { id: "12", start: "335.5", end: "366" }
-          - { id: "13", start: "366", end: "396.5" }
-          - { id: "14", start: "396.5", end: "427" }
-          - { id: "15", start: "427", end: "457.5" }
-          - { id: "16", start: "457.5", end: "488" }
-          - { id: "17", start: "488", end: "518.5" }
-          - { id: "18", start: "518.5", end: "549" }
-          - { id: "19", start: "549", end: "579.5" }
-          - { id: "20", start: "579.5", end: "609.1" }
+          - { id: "001", start: "0.0", end: "6.09" }
+          - { id: "002", start: "6.09", end: "12.18" }
+          - { id: "003", start: "12.18", end: "18.27" }
+          - { id: "004", start: "18.27", end: "24.36" }
+          - { id: "005", start: "24.36", end: "30.46" }
+          - { id: "006", start: "30.46", end: "36.55" }
+          - { id: "007", start: "36.55", end: "42.64" }
+          - { id: "008", start: "42.64", end: "48.73" }
+          - { id: "009", start: "48.73", end: "54.82" }
+          - { id: "010", start: "54.82", end: "60.91" }
+          - { id: "011", start: "60.91", end: "67.0" }
+          - { id: "012", start: "67.0", end: "73.09" }
+          - { id: "013", start: "73.09", end: "79.18" }
+          - { id: "014", start: "79.18", end: "85.27" }
+          - { id: "015", start: "85.27", end: "91.37" }
+          - { id: "016", start: "91.37", end: "97.46" }
+          - { id: "017", start: "97.46", end: "103.55" }
+          - { id: "018", start: "103.55", end: "109.64" }
+          - { id: "019", start: "109.64", end: "115.73" }
+          - { id: "020", start: "115.73", end: "121.82" }
+          - { id: "021", start: "121.82", end: "127.91" }
+          - { id: "022", start: "127.91", end: "134.0" }
+          - { id: "023", start: "134.0", end: "140.09" }
+          - { id: "024", start: "140.09", end: "146.18" }
+          - { id: "025", start: "146.18", end: "152.28" }
+          - { id: "026", start: "152.28", end: "158.37" }
+          - { id: "027", start: "158.37", end: "164.46" }
+          - { id: "028", start: "164.46", end: "170.55" }
+          - { id: "029", start: "170.55", end: "176.64" }
+          - { id: "030", start: "176.64", end: "182.73" }
+          - { id: "031", start: "182.73", end: "188.82" }
+          - { id: "032", start: "188.82", end: "194.91" }
+          - { id: "033", start: "194.91", end: "201.0" }
+          - { id: "034", start: "201.0", end: "207.09" }
+          - { id: "035", start: "207.09", end: "213.19" }
+          - { id: "036", start: "213.19", end: "219.28" }
+          - { id: "037", start: "219.28", end: "225.37" }
+          - { id: "038", start: "225.37", end: "231.46" }
+          - { id: "039", start: "231.46", end: "237.55" }
+          - { id: "040", start: "237.55", end: "243.64" }
+          - { id: "041", start: "243.64", end: "249.73" }
+          - { id: "042", start: "249.73", end: "255.82" }
+          - { id: "043", start: "255.82", end: "261.91" }
+          - { id: "044", start: "261.91", end: "268.0" }
+          - { id: "045", start: "268.0", end: "274.1" }
+          - { id: "046", start: "274.1", end: "280.19" }
+          - { id: "047", start: "280.19", end: "286.28" }
+          - { id: "048", start: "286.28", end: "292.37" }
+          - { id: "049", start: "292.37", end: "298.46" }
+          - { id: "050", start: "298.46", end: "304.55" }
+          - { id: "051", start: "304.55", end: "310.64" }
+          - { id: "052", start: "310.64", end: "316.73" }
+          - { id: "053", start: "316.73", end: "322.82" }
+          - { id: "054", start: "322.82", end: "328.91" }
+          - { id: "055", start: "328.91", end: "335.0" }
+          - { id: "056", start: "335.0", end: "341.1" }
+          - { id: "057", start: "341.1", end: "347.19" }
+          - { id: "058", start: "347.19", end: "353.28" }
+          - { id: "059", start: "353.28", end: "359.37" }
+          - { id: "060", start: "359.37", end: "365.46" }
+          - { id: "061", start: "365.46", end: "371.55" }
+          - { id: "062", start: "371.55", end: "377.64" }
+          - { id: "063", start: "377.64", end: "383.73" }
+          - { id: "064", start: "383.73", end: "389.82" }
+          - { id: "065", start: "389.82", end: "395.92" }
+          - { id: "066", start: "395.92", end: "402.01" }
+          - { id: "067", start: "402.01", end: "408.1" }
+          - { id: "068", start: "408.1", end: "414.19" }
+          - { id: "069", start: "414.19", end: "420.28" }
+          - { id: "070", start: "420.28", end: "426.37" }
+          - { id: "071", start: "426.37", end: "432.46" }
+          - { id: "072", start: "432.46", end: "438.55" }
+          - { id: "073", start: "438.55", end: "444.64" }
+          - { id: "074", start: "444.64", end: "450.73" }
+          - { id: "075", start: "450.73", end: "456.82" }
+          - { id: "076", start: "456.82", end: "462.92" }
+          - { id: "077", start: "462.92", end: "469.01" }
+          - { id: "078", start: "469.01", end: "475.1" }
+          - { id: "079", start: "475.1", end: "481.19" }
+          - { id: "080", start: "481.19", end: "487.28" }
+          - { id: "081", start: "487.28", end: "493.37" }
+          - { id: "082", start: "493.37", end: "499.46" }
+          - { id: "083", start: "499.46", end: "505.55" }
+          - { id: "084", start: "505.55", end: "511.64" }
+          - { id: "085", start: "511.64", end: "517.74" }
+          - { id: "086", start: "517.74", end: "523.83" }
+          - { id: "087", start: "523.83", end: "529.92" }
+          - { id: "088", start: "529.92", end: "536.01" }
+          - { id: "089", start: "536.01", end: "542.1" }
+          - { id: "090", start: "542.1", end: "548.19" }
+          - { id: "091", start: "548.19", end: "554.28" }
+          - { id: "092", start: "554.28", end: "560.37" }
+          - { id: "093", start: "560.37", end: "566.46" }
+          - { id: "094", start: "566.46", end: "572.55" }
+          - { id: "095", start: "572.55", end: "578.64" }
+          - { id: "096", start: "578.64", end: "584.74" }
+          - { id: "097", start: "584.74", end: "590.83" }
+          - { id: "098", start: "590.83", end: "596.92" }
+          - { id: "099", start: "596.92", end: "603.01" }
+          - { id: "100", start: "603.01", end: "609.1" }
 
     steps:
       - name: Checkout repository
@@ -125,9 +205,9 @@ jobs:
       - name: Generate studio SFX automatically
         run: python3 scripts/generate_sfx.py
 
-      - name: Verify all 20 chunks and mux audio + SFX
+      - name: Verify all 100 chunks and mux audio + SFX
         env:
-          EXPECTED_CHUNKS: '20'
+          EXPECTED_CHUNKS: '100'
         run: |
           chmod +x scripts/merge_and_mux.sh
           ./scripts/merge_and_mux.sh
