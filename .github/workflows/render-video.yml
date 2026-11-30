@@ -36,20 +36,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         chunk:
-          - { id: "01", start: "0", end: "56" }
-          - { id: "02", start: "56", end: "112" }
-          - { id: "03", start: "112", end: "168" }
-          - { id: "04", start: "168", end: "224" }
-          - { id: "05", start: "224", end: "280" }
-          - { id: "06", start: "280", end: "336" }
-          - { id: "07", start: "336", end: "392" }
-          - { id: "08", start: "392", end: "448" }
-          - { id: "09", start: "448", end: "504" }
-          - { id: "10", start: "504", end: "560" }
-          - { id: "11", start: "560", end: "609.1" }
+          - { id: "01", start: "0", end: "30.5" }
+          - { id: "02", start: "30.5", end: "61" }
+          - { id: "03", start: "61", end: "91.5" }
+          - { id: "04", start: "91.5", end: "122" }
+          - { id: "05", start: "122", end: "152.5" }
+          - { id: "06", start: "152.5", end: "183" }
+          - { id: "07", start: "183", end: "213.5" }
+          - { id: "08", start: "213.5", end: "244" }
+          - { id: "09", start: "244", end: "274.5" }
+          - { id: "10", start: "274.5", end: "305" }
+          - { id: "11", start: "305", end: "335.5" }
+          - { id: "12", start: "335.5", end: "366" }
+          - { id: "13", start: "366", end: "396.5" }
+          - { id: "14", start: "396.5", end: "427" }
+          - { id: "15", start: "427", end: "457.5" }
+          - { id: "16", start: "457.5", end: "488" }
+          - { id: "17", start: "488", end: "518.5" }
+          - { id: "18", start: "518.5", end: "549" }
+          - { id: "19", start: "549", end: "579.5" }
+          - { id: "20", start: "579.5", end: "609.1" }
 
     steps:
       - name: Checkout repository
@@ -104,9 +113,9 @@ jobs:
       - name: Generate studio SFX automatically
         run: python3 scripts/generate_sfx.py
 
-      - name: Verify all 11 chunks and mux audio + SFX
+      - name: Verify all 20 chunks and mux audio + SFX
         env:
-          EXPECTED_CHUNKS: '11'
+          EXPECTED_CHUNKS: '20'
         run: |
           chmod +x scripts/merge_and_mux.sh
           ./scripts/merge_and_mux.sh
