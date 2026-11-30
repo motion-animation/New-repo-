@@ -41,7 +41,8 @@ html, body {
   transform-style: preserve-3d;
   will-change: transform, opacity;
   pointer-events: none;
-  display: none;
+  visibility: hidden;
+  opacity: 0;
 }
 
 .camera-rig {

@@ -423,7 +423,7 @@
       sceneOpacity = Math.min(sceneOpacity, easeOutCubic(timeToEnd / trDur));
     }
 
-    ref.container.style.display = 'block';
+    ref.container.style.visibility = 'visible';
     ref.container.style.opacity = String(sceneOpacity);
 
     // Subtle micro-punch when a subBeat triggers
@@ -462,7 +462,7 @@
       if (cfg.category === 'BACKGROUND PLATE') {
         const bgParallaxX = -camX * 0.65;
         const bgParallaxY = -camY * 0.65;
-        el.style.transform = `translate3d(${bgParallaxX.toFixed(2)}px, ${bgParallaxY.toFixed(2)}px, -120px) scale(1.05)`;
+        el.style.transform = `translate3d(${bgParallaxX.toFixed(2)}px, ${bgParallaxY.toFixed(2)}px, 0px) scale(1.06)`;
         continue;
       }
 
@@ -645,7 +645,7 @@
         applySceneAtTime(scene, t);
         if (scene.badge) activeBadge = scene.badge;
       } else {
-        if (ref) ref.container.style.display = 'none';
+        if (ref) { ref.container.style.visibility = 'hidden'; ref.container.style.opacity = '0'; }
         const beatList = BEAT_REFS.get(scene.id) || [];
         for (const b of beatList) b.el.style.display = 'none';
       }

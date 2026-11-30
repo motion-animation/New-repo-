@@ -62,10 +62,6 @@ async function main() {
       '--no-sandbox',
       '--disable-setuid-sandbox',
       '--disable-dev-shm-usage',
-      '--use-gl=angle',
-      '--use-angle=swiftshader-webgl',
-      '--enable-webgl',
-      '--ignore-gpu-blocklist',
       '--hide-scrollbars',
       '--window-size=3840,2160',
     ],
@@ -85,7 +81,10 @@ async function main() {
       const t = globalFrame / fps;
 
       await page.evaluate((timeSec) => {
-        window.setFrame(timeSec);
+        return new Promise((resolve) => {
+          window.setFrame(timeSec);
+          requestAnimationFrame(() => requestAnimationFrame(resolve));
+        });
       }, t);
 
       const frameName = `frame_${String(i).padStart(6, '0')}.jpg`;
