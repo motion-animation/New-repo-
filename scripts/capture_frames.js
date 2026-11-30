@@ -38,9 +38,9 @@ function startStaticServer(rootDir) {
 }
 
 async function main() {
-  const chunkId = process.env.CHUNK_ID || '01';
+  const chunkId = String(process.env.CHUNK_ID || '001').padStart(3, '0');
   const chunkStart = parseFloat(process.env.CHUNK_START || '0');
-  const chunkEnd = parseFloat(process.env.CHUNK_END || '30.5');
+  const chunkEnd = parseFloat(process.env.CHUNK_END || '6.09');
   const fps = parseInt(process.env.FPS || '30', 10);
 
   const projectRoot = path.resolve(__dirname, '..');
@@ -52,7 +52,7 @@ async function main() {
   const endFrame = Math.round(chunkEnd * fps);
   const totalFrames = endFrame - startFrame;
 
-  console.log(`[chunk-${chunkId}] Rendering frames ${startFrame}..${endFrame - 1} (${totalFrames} frames, ${chunkStart}s -> ${chunkEnd}s @ ${fps}fps)`);
+  console.log(`[chunk-${chunkId}] Loading scenes/scene_${chunkId}.html (${totalFrames} frames, ${chunkStart}s -> ${chunkEnd}s @ ${fps}fps)`);
 
   const { server, port } = await startStaticServer(publicDir);
   const browser = await puppeteer.launch({
@@ -70,11 +70,9 @@ async function main() {
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 3840, height: 2160, deviceScaleFactor: 1 });
-    await page.goto(`http://127.0.0.1:${port}/index.html`, { waitUntil: 'networkidle0', timeout: 120000 });
+    await page.goto(`http://127.0.0.1:${port}/scenes/scene_${chunkId}.html`, { waitUntil: 'networkidle0', timeout: 120000 });
 
-    await page.waitForFunction(() => window.__READY__ === true || window.__INIT_ERROR__, { timeout: 120000 });
-    const initErr = await page.evaluate(() => window.__INIT_ERROR__);
-    if (initErr) throw new Error(`Timeline initialization failed: ${initErr}`);
+    await page.waitForFunction(() => window.__READY__ === true, { timeout: 60000 });
 
     for (let i = 0; i < totalFrames; i++) {
       const globalFrame = startFrame + i;
@@ -94,7 +92,7 @@ async function main() {
         quality: 95,
       });
 
-      if ((i + 1) % 150 === 0 || i + 1 === totalFrames) {
+      if ((i + 1) % 60 === 0 || i + 1 === totalFrames) {
         console.log(`[chunk-${chunkId}] Captured ${i + 1}/${totalFrames} frames (t=${t.toFixed(2)}s)`);
       }
     }
