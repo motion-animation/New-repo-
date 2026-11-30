@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-EXPECTED_CHUNKS="${EXPECTED_CHUNKS:-11}"
+EXPECTED_CHUNKS="${EXPECTED_CHUNKS:-20}"
 mkdir -p output
 
 # 1. Verify all chunks exist in exact order
@@ -63,13 +63,13 @@ else:
     idx = 1
     if has_vo:
         cmd.extend(["-i", vo_path])
-        filter_parts.append(f"[{idx}:a]volume=1.0[vo]")
+        filter_parts.append(f"[{idx}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=1.0[vo]")
         mix_inputs.append("[vo]")
         idx += 1
     for p, delay_ms in active_sfx:
         cmd.extend(["-i", p])
         tag = f"sfx{idx}"
-        filter_parts.append(f"[{idx}:a]adelay={delay_ms}|{delay_ms},volume=0.35[{tag}]")
+        filter_parts.append(f"[{idx}:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay={delay_ms}|{delay_ms},volume=0.35[{tag}]")
         mix_inputs.append(f"[{tag}]")
         idx += 1
 
