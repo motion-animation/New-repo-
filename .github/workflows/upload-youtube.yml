@@ -1,0 +1,83 @@
+name: Upload 4K Video to YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: 'YouTube Video Title (leave blank to use metadata.json)'
+        required: false
+        default: ''
+      description:
+        description: 'YouTube Video Description (leave blank to use metadata.json)'
+        required: false
+        default: ''
+      tags:
+        description: 'Comma-separated tags (leave blank to use metadata.json)'
+        required: false
+        default: ''
+      thumbnail_path:
+        description: 'Thumbnail image path in repo (leave blank to use metadata.json)'
+        required: false
+        default: ''
+      render_run_id:
+        description: 'Optional Render workflow Run ID (leave blank for latest successful run)'
+        required: false
+        default: ''
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  upload:
+    name: Upload Unlisted 4K Video
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Download final-4k-video from latest successful Render run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_RUN_ID: ${{ github.event.inputs.render_run_id }}
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          RUN_ID="${INPUT_RUN_ID}"
+          if [ -z "${RUN_ID}" ]; then
+            RUN_ID=$(gh run list \
+              --repo "${{ github.repository }}" \
+              --workflow "render-video.yml" \
+              --status success \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId')
+          fi
+          if [ -z "${RUN_ID}" ] || [ "${RUN_ID}" = "null" ]; then
+            echo "ERROR: No successful render-video.yml run found." >&2
+            exit 1
+          fi
+          echo "Downloading final-4k-video from Render run ID: ${RUN_ID}"
+          gh run download "${RUN_ID}" \
+            --repo "${{ github.repository }}" \
+            --name "final-4k-video" \
+            --dir output
+          ls -lh output/final_4k.mp4
+
+      - name: Upload to YouTube (Unlisted)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          INPUT_TITLE: ${{ github.event.inputs.title }}
+          INPUT_DESCRIPTION: ${{ github.event.inputs.description }}
+          INPUT_TAGS: ${{ github.event.inputs.tags }}
+          INPUT_THUMBNAIL: ${{ github.event.inputs.thumbnail_path }}
+        run: node scripts/upload_youtube.mjs

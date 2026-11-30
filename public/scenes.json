@@ -1,0 +1,3506 @@
+{
+  "fps": 30,
+  "width": 3840,
+  "height": 2160,
+  "duration": 609.08,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "start": 0.0,
+      "end": 4.98,
+      "renderEnd": 5.52,
+      "narrationMeaning": "Hook question: what is ethical hacking / understanding cybersecurity from zero.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": "orbit_ring",
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.12,
+        "startRotateY": -1.5,
+        "endRotateY": 1.5
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.5
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/atmosphere/scene_001_blue_particles.png",
+          "category": "ATMOSPHERIC ASSET",
+          "keyMode": "global",
+          "zIndex": 20,
+          "x": 0,
+          "y": 0,
+          "scale": 1.08,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.85,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "drift_up"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -20,
+          "scale": 0.72,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "rotateY_gentle"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 0.1,
+          "icon": "shield",
+          "label": "Ethical Hacking",
+          "accent": "cyan",
+          "pos": "top_right"
+        },
+        {
+          "time": 2.52,
+          "icon": "terminal",
+          "label": "Cybersecurity From Zero",
+          "accent": "indigo",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_002",
+      "start": 5.52,
+      "end": 11.28,
+      "renderEnd": 11.62,
+      "narrationMeaning": "Imagine waking up and discovering your email account has been accessed by someone else.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": "alert_pulse",
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.08
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_002_cyber_city_night.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/atmosphere/scene_002_red_particles.png",
+          "category": "ATMOSPHERIC ASSET",
+          "keyMode": "global",
+          "zIndex": 20,
+          "x": 0,
+          "y": 0,
+          "scale": 1.08,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.85,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "drift_up_fast"
+        },
+        {
+          "src": "assets/foreground/scene_002_padlock_open.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -20,
+          "scale": 0.72,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "impact_snap",
+          "hold": "pulse_red"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 5.52,
+          "icon": "mail",
+          "label": "Account Compromised",
+          "accent": "rose",
+          "pos": "top_right"
+        },
+        {
+          "time": 8.4,
+          "icon": "alert",
+          "label": "Unauthorized Access",
+          "accent": "rose",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_003",
+      "start": 11.62,
+      "end": 18.12,
+      "renderEnd": 18.58,
+      "narrationMeaning": "Private information, photos, documents and even financial accounts could be at risk.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "dolly_x",
+        "startX": -45,
+        "endX": 45,
+        "startScale": 1.05,
+        "endScale": 1.08
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.4
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_003_document_stack.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -20,
+          "scale": 0.76,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "float_3d"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 11.62,
+          "icon": "lock",
+          "label": "Private Information",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 13.4,
+          "icon": "image",
+          "label": "Personal Photos",
+          "accent": "cyan",
+          "pos": "left_2"
+        },
+        {
+          "time": 14.9,
+          "icon": "fileText",
+          "label": "Sensitive Documents",
+          "accent": "amber",
+          "pos": "left_3"
+        },
+        {
+          "time": 16.4,
+          "icon": "creditCard",
+          "label": "Financial Accounts",
+          "accent": "rose",
+          "pos": "left_4"
+        }
+      ]
+    },
+    {
+      "id": "scene_004",
+      "start": 18.58,
+      "end": 30.56,
+      "renderEnd": 31.26,
+      "narrationMeaning": "Now imagine a company facing the same situation at scale \u2014 thousands of customers affected, systems down, information exposed.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": "alert_pulse",
+      "camera": {
+        "move": "pull_back",
+        "startScale": 1.16,
+        "endScale": 1.03
+      },
+      "transition": {
+        "type": "fade-black",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_004_server_room.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_004_corrupted_cube.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -10,
+          "scale": 0.7,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "flicker_red"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 18.58,
+          "icon": "building",
+          "label": "Enterprise Scale",
+          "accent": "rose",
+          "pos": "top_right"
+        },
+        {
+          "time": 22.8,
+          "icon": "users",
+          "label": "Thousands Affected",
+          "accent": "rose",
+          "pos": "mid_right"
+        },
+        {
+          "time": 26.2,
+          "icon": "server",
+          "label": "Systems Offline",
+          "accent": "amber",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_005",
+      "start": 31.26,
+      "end": 34.1,
+      "renderEnd": 34.78,
+      "narrationMeaning": "This is why cyber security matters.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": "shield_aura",
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_005_protected_cube.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -20,
+          "scale": 0.72,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 31.26,
+          "icon": "shieldCheck",
+          "label": "Why Security Matters",
+          "accent": "cyan",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_006",
+      "start": 34.78,
+      "end": 44.78,
+      "renderEnd": 45.38,
+      "narrationMeaning": "But here's an interesting question \u2014 what if the people who understand how hackers think were hired to protect systems? That's where ethical hacking comes in.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": "connection_arc",
+      "camera": {
+        "move": "orbit",
+        "startRotateY": -3.0,
+        "endRotateY": 3.0,
+        "startScale": 1.04,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -30,
+          "scale": 0.62,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -620,
+          "y": 40,
+          "scale": 0.68,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 620,
+          "y": 40,
+          "scale": 0.68,
+          "flipX": true,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 36.8,
+          "icon": "brain",
+          "label": "Think Like an Attacker",
+          "accent": "cyan",
+          "pos": "top_left"
+        },
+        {
+          "time": 41.2,
+          "icon": "shieldCheck",
+          "label": "Hired to Defend",
+          "accent": "emerald",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_007",
+      "start": 45.38,
+      "end": 61.4,
+      "renderEnd": 61.78,
+      "narrationMeaning": "Ethical hacking is testing systems to identify weaknesses before malicious attackers exploit them \u2014 ethical hackers find vulnerabilities and help fix them.",
+      "badge": "DEFINITION",
+      "scrim": 0.25,
+      "svg": "orbit_ring",
+      "camera": {
+        "move": "orbit",
+        "startRotateY": -4.0,
+        "endRotateY": 4.0,
+        "startScale": 1.04,
+        "endScale": 1.11
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_007_bug_icon.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 360,
+          "y": -60,
+          "scale": 0.34,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "orbit_shield"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -20,
+          "scale": 0.68,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 45.38,
+          "icon": "search",
+          "label": "Proactive Testing",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 51.0,
+          "icon": "bug",
+          "label": "Find Weaknesses First",
+          "accent": "amber",
+          "pos": "left_2"
+        },
+        {
+          "time": 56.5,
+          "icon": "wrench",
+          "label": "Patch & Strengthen",
+          "accent": "emerald",
+          "pos": "left_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_008",
+      "start": 61.78,
+      "end": 74.76,
+      "renderEnd": 75.26,
+      "narrationMeaning": "Think of it like hiring someone to inspect the doors, windows, locks and cameras of a building \u2014 their job isn't to break in or steal, it's to find weak points.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "dolly_x",
+        "startX": -50,
+        "endX": 50,
+        "startScale": 1.06,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.1
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_008_vault_environment.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -240,
+          "y": 60,
+          "scale": 0.64,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "track_right"
+        },
+        {
+          "src": "assets/foreground/scene_008_cctv_camera.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -520,
+          "y": -320,
+          "scale": 0.34,
+          "flipX": false,
+          "anchor": "50% 10%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_down",
+          "hold": "sway_scan"
+        },
+        {
+          "src": "assets/foreground/scene_008_open_vault_door.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 420,
+          "y": 10,
+          "scale": 0.68,
+          "flipX": false,
+          "anchor": "15% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "swing_open"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 63.0,
+          "icon": "key",
+          "label": "Doors & Locks",
+          "accent": "cyan",
+          "pos": "top_left"
+        },
+        {
+          "time": 67.5,
+          "icon": "eye",
+          "label": "Cameras & Sensors",
+          "accent": "cyan",
+          "pos": "mid_left"
+        },
+        {
+          "time": 71.0,
+          "icon": "shieldCheck",
+          "label": "Find Weak Points",
+          "accent": "emerald",
+          "pos": "bottom_left"
+        }
+      ]
+    },
+    {
+      "id": "scene_009",
+      "start": 75.26,
+      "end": 95.28,
+      "renderEnd": 95.8,
+      "narrationMeaning": "The same concept applies to websites, apps, cloud platforms, networks and services \u2014 even a small mistake can create serious problems; ethical hackers find mistakes in a controlled, authorized environment.",
+      "badge": null,
+      "scrim": 0.45,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 35,
+        "endY": -25,
+        "startScale": 1.08,
+        "endScale": 1.03
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_009_corporate_office.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -20,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/infographics/scene_009_scope_boundary.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -20,
+          "scale": 0.86,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_in_delay",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 75.26,
+          "icon": "globe",
+          "label": "Websites & Apps",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 78.2,
+          "icon": "cloud",
+          "label": "Cloud Platforms",
+          "accent": "cyan",
+          "pos": "left_2"
+        },
+        {
+          "time": 81.0,
+          "icon": "network",
+          "label": "Networks & Services",
+          "accent": "indigo",
+          "pos": "left_3"
+        },
+        {
+          "time": 86.0,
+          "icon": "alert",
+          "label": "Small Mistake \u2192 Big Risk",
+          "accent": "amber",
+          "pos": "right_1"
+        },
+        {
+          "time": 90.5,
+          "icon": "checkCircle",
+          "label": "Authorized Control",
+          "accent": "emerald",
+          "pos": "right_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_010",
+      "start": 95.8,
+      "end": 106.2,
+      "renderEnd": 106.9,
+      "narrationMeaning": "Before going deeper, let's understand the different types of hackers \u2014 White Hat, Black Hat and Grey Hat describe different approaches.",
+      "badge": null,
+      "scrim": 0.25,
+      "svg": "three_spotlights",
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.4
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_010_org_group_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": 20,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 99.5,
+          "icon": "shieldCheck",
+          "label": "White Hat",
+          "accent": "cyan",
+          "pos": "col_1"
+        },
+        {
+          "time": 101.8,
+          "icon": "skull",
+          "label": "Black Hat",
+          "accent": "rose",
+          "pos": "col_2"
+        },
+        {
+          "time": 103.6,
+          "icon": "scale",
+          "label": "Grey Hat",
+          "accent": "amber",
+          "pos": "col_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_011",
+      "start": 106.9,
+      "end": 126.34,
+      "renderEnd": 127.04,
+      "narrationMeaning": "White Hat hackers work with permission \u2014 they test systems, document findings and help organizations improve security, working for tech companies, security firms, banks or government.",
+      "badge": "WHITE HAT",
+      "scrim": 0.45,
+      "svg": null,
+      "camera": {
+        "move": "dolly_x",
+        "startX": -35,
+        "endX": 35,
+        "startScale": 1.05,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.1
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_009_corporate_office.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_011_trust_balance.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 540,
+          "y": -180,
+          "scale": 0.34,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "rotate_slow"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -340,
+          "y": 40,
+          "scale": 0.68,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": "cool_blue",
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 220,
+          "y": -20,
+          "scale": 0.56,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 106.9,
+          "icon": "checkCircle",
+          "label": "Explicit Permission",
+          "accent": "cyan",
+          "pos": "right_1"
+        },
+        {
+          "time": 113.0,
+          "icon": "fileText",
+          "label": "Document Findings",
+          "accent": "cyan",
+          "pos": "right_2"
+        },
+        {
+          "time": 119.5,
+          "icon": "landmark",
+          "label": "Banks \u00b7 Tech \u00b7 Gov",
+          "accent": "emerald",
+          "pos": "right_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_012",
+      "start": 127.04,
+      "end": 143.3,
+      "renderEnd": 143.78,
+      "narrationMeaning": "Black Hat hackers use their knowledge for malicious purposes \u2014 unauthorized access, stolen information, disrupted services, financial damage and privacy violations.",
+      "badge": "BLACK HAT",
+      "scrim": 0.25,
+      "svg": "alert_pulse",
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.04,
+        "endScale": 1.13
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.1
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/atmosphere/scene_002_red_particles.png",
+          "category": "ATMOSPHERIC ASSET",
+          "keyMode": "global",
+          "zIndex": 20,
+          "x": 0,
+          "y": 0,
+          "scale": 1.08,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.9,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "drift_up_fast"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -380,
+          "y": 40,
+          "scale": 0.66,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": "harsh_red",
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_004_corrupted_cube.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 220,
+          "y": -10,
+          "scale": 0.66,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "impact_snap",
+          "hold": "flicker_red"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 127.04,
+          "icon": "alert",
+          "label": "Malicious Intent",
+          "accent": "rose",
+          "pos": "right_1"
+        },
+        {
+          "time": 132.5,
+          "icon": "database",
+          "label": "Stolen Data",
+          "accent": "rose",
+          "pos": "right_2"
+        },
+        {
+          "time": 137.5,
+          "icon": "zap",
+          "label": "Disrupted Services",
+          "accent": "rose",
+          "pos": "right_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_013",
+      "start": 143.78,
+      "end": 165.28,
+      "renderEnd": 165.78,
+      "narrationMeaning": "Grey Hat hackers fall between the two \u2014 intentions may not be malicious but they test without permission; good intentions don't make unauthorized access legal; permission matters; a genuine ethical hacker works within defined boundaries and has authorization.",
+      "badge": "GREY HAT",
+      "scrim": 0.25,
+      "svg": "split_zone",
+      "camera": {
+        "move": "orbit",
+        "startRotateY": 3.0,
+        "endRotateY": -3.0,
+        "startScale": 1.04,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -340,
+          "y": 40,
+          "scale": 0.66,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": "amber_neutral",
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_013_balance_scale.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "global",
+          "zIndex": 40,
+          "x": 260,
+          "y": -20,
+          "scale": 0.64,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "tilt_to_blue"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 143.78,
+          "icon": "scale",
+          "label": "Between Both Worlds",
+          "accent": "amber",
+          "pos": "top_right"
+        },
+        {
+          "time": 150.5,
+          "icon": "alert",
+          "label": "No Permission = Illegal",
+          "accent": "rose",
+          "pos": "mid_right"
+        },
+        {
+          "time": 158.0,
+          "icon": "shieldCheck",
+          "label": "Authorization Matters",
+          "accent": "cyan",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_014",
+      "start": 165.78,
+      "end": 176.3,
+      "renderEnd": 176.86,
+      "narrationMeaning": "A genuine ethical hacker works within clearly defined boundaries and has authorization \u2014 so what does an ethical hacker actually do?",
+      "badge": null,
+      "scrim": 0.45,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.12
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_009_corporate_office.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_009_scope_boundary.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.88,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -40,
+          "y": 30,
+          "scale": 0.62,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 165.78,
+          "icon": "checkCircle",
+          "label": "Defined Boundaries",
+          "accent": "cyan",
+          "pos": "top_right"
+        },
+        {
+          "time": 171.5,
+          "icon": "zap",
+          "label": "How It Works",
+          "accent": "emerald",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_015",
+      "start": 176.86,
+      "end": 186.92,
+      "renderEnd": 186.92,
+      "narrationMeaning": "The process usually begins with understanding the system being tested \u2014 a website, app, internal network or cloud service.",
+      "badge": "STEP 01 \u00b7 SYSTEM",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "dolly_x",
+        "startX": -45,
+        "endX": 45,
+        "startScale": 1.04,
+        "endScale": 1.08
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_015_laptop_open_blank.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -480,
+          "y": 20,
+          "scale": 0.5,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "seq_glow_0"
+        },
+        {
+          "src": "assets/foreground/scene_015_network_router.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": 30,
+          "scale": 0.46,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "seq_glow_1"
+        },
+        {
+          "src": "assets/foreground/scene_015_server_rack.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 480,
+          "y": 0,
+          "scale": 0.54,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "seq_glow_2"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 176.86,
+          "icon": "globe",
+          "label": "Website / Web App",
+          "accent": "cyan",
+          "pos": "top_left"
+        },
+        {
+          "time": 181.5,
+          "icon": "network",
+          "label": "Internal Network",
+          "accent": "cyan",
+          "pos": "top_center"
+        },
+        {
+          "time": 184.2,
+          "icon": "cloud",
+          "label": "Cloud Service",
+          "accent": "indigo",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_016",
+      "start": 186.92,
+      "end": 207.46,
+      "renderEnd": 208.02,
+      "narrationMeaning": "Before testing begins, the organization defines the scope \u2014 exactly which systems can be tested, what's allowed, limitations, and timing; testing must never affect systems outside the authorized environment.",
+      "badge": "STEP 01 \u00b7 SCOPE",
+      "scrim": 0.25,
+      "svg": "scope_brackets",
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.12,
+        "startX": 0,
+        "endX": -120
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.12
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_009_scope_boundary.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": -230,
+          "y": 0,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "tighten_scope"
+        },
+        {
+          "src": "assets/foreground/scene_015_laptop_open_blank.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -420,
+          "y": 20,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_015_network_router.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -40,
+          "y": 30,
+          "scale": 0.44,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_015_server_rack.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 540,
+          "y": 10,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": "dim_out_scope",
+          "entrance": "none",
+          "hold": "static_dim"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 186.92,
+          "icon": "checkCircle",
+          "label": "In Scope (Authorized)",
+          "accent": "emerald",
+          "pos": "top_left"
+        },
+        {
+          "time": 197.0,
+          "icon": "alert",
+          "label": "Out of Scope (Off-Limits)",
+          "accent": "rose",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_017",
+      "start": 208.02,
+      "end": 230.18,
+      "renderEnd": 230.88,
+      "narrationMeaning": "After that comes reconnaissance \u2014 collecting information about the target system within the approved scope, such as publicly documented technologies and components, to understand structure and identify areas needing closer assessment.",
+      "badge": "STEP 02 \u00b7 RECON",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "drift",
+        "startScale": 1.04,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_017_radar_scan.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.82,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "rotate_slow"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.74,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_017_magnifying_glass.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 120,
+          "y": -40,
+          "scale": 0.52,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "scan_sweep"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 208.02,
+          "icon": "search",
+          "label": "Reconnaissance",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 216.0,
+          "icon": "layers",
+          "label": "Map Tech Stack",
+          "accent": "indigo",
+          "pos": "left_2"
+        },
+        {
+          "time": 223.5,
+          "icon": "eye",
+          "label": "Identify Entry Points",
+          "accent": "emerald",
+          "pos": "left_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_018",
+      "start": 230.88,
+      "end": 257.64,
+      "renderEnd": 258.26,
+      "narrationMeaning": "Next comes vulnerability assessment \u2014 a vulnerability is a weakness in software, configuration, architecture, or practice; common examples include outdated software, weak access controls, insecure configuration and improper data handling; ethical hackers examine these using tools, knowledge and manual analysis.",
+      "badge": "STEP 03 \u00b7 ASSESSMENT",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.04,
+        "endScale": 1.14
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.12
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_007_bug_icon.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.46,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_amber"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.76,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.65,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/infographics/scene_007_bug_icon.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": -360,
+          "y": -160,
+          "scale": 0.24,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.45,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/infographics/scene_007_bug_icon.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 380,
+          "y": 130,
+          "scale": 0.24,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.45,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_017_magnifying_glass.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 40,
+          "y": -10,
+          "scale": 0.56,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "focus_lock"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 230.88,
+          "icon": "bug",
+          "label": "Vulnerability Assessment",
+          "accent": "amber",
+          "pos": "left_1"
+        },
+        {
+          "time": 240.0,
+          "icon": "alert",
+          "label": "Outdated Software",
+          "accent": "rose",
+          "pos": "left_2"
+        },
+        {
+          "time": 246.5,
+          "icon": "lock",
+          "label": "Weak Access Controls",
+          "accent": "rose",
+          "pos": "left_3"
+        },
+        {
+          "time": 252.0,
+          "icon": "wrench",
+          "label": "Manual + Tool Analysis",
+          "accent": "cyan",
+          "pos": "right_1"
+        }
+      ]
+    },
+    {
+      "id": "scene_019",
+      "start": 258.26,
+      "end": 279.48,
+      "renderEnd": 279.48,
+      "narrationMeaning": "Once a weakness is identified, the next step is validation \u2014 finding something suspicious isn't enough; professionals must confirm whether it's real, how serious, and what conditions apply; testing stays within agreed authorization and safety boundaries.",
+      "badge": "STEP 04 \u00b7 VALIDATION",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_007_bug_icon.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 320,
+          "y": -80,
+          "scale": 0.34,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/infographics/scene_009_scope_boundary.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.88,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.7,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_013_balance_scale.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "global",
+          "zIndex": 40,
+          "x": -120,
+          "y": 0,
+          "scale": 0.64,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "settle_level"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 258.26,
+          "icon": "checkCircle",
+          "label": "Validate Real Risk",
+          "accent": "cyan",
+          "pos": "right_1"
+        },
+        {
+          "time": 267.0,
+          "icon": "scale",
+          "label": "Measure Severity",
+          "accent": "amber",
+          "pos": "right_2"
+        },
+        {
+          "time": 273.5,
+          "icon": "shieldCheck",
+          "label": "Safe Boundaries",
+          "accent": "emerald",
+          "pos": "right_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_020",
+      "start": 279.48,
+      "end": 301.34,
+      "renderEnd": 301.84,
+      "narrationMeaning": "After the assessment, everything is documented \u2014 the report explains vulnerabilities, impact, severity and recommended solutions; this report is one of the most valuable parts, because fixing it is what makes the work meaningful.",
+      "badge": "STEP 05 \u00b7 REPORTING",
+      "scrim": 0.45,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.12
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_009_corporate_office.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_020_report_document.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -180,
+          "y": 0,
+          "scale": 0.66,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "float_3d"
+        },
+        {
+          "src": "assets/foreground/scene_005_protected_cube.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 320,
+          "y": -20,
+          "scale": 0.5,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 279.48,
+          "icon": "fileText",
+          "label": "Vulnerability Report",
+          "accent": "cyan",
+          "pos": "right_1"
+        },
+        {
+          "time": 287.0,
+          "icon": "alert",
+          "label": "Impact & Severity",
+          "accent": "amber",
+          "pos": "right_2"
+        },
+        {
+          "time": 293.0,
+          "icon": "wrench",
+          "label": "Actionable Fixes",
+          "accent": "emerald",
+          "pos": "right_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_021",
+      "start": 301.84,
+      "end": 319.34,
+      "renderEnd": 320.02,
+      "narrationMeaning": "Now let's talk about the tools used in ethical hacking \u2014 one of the most well-known cybersecurity operating systems is Kali Linux, a Linux distribution for penetration testing, security research and digital forensics with a wide collection of security-related tools.",
+      "badge": "TOOLS \u00b7 KALI LINUX",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "orbit",
+        "startRotateY": -2.5,
+        "endRotateY": 2.5,
+        "startScale": 1.04,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_021_control_room.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_021_terminal_device.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": 0,
+          "scale": 0.72,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 301.84,
+          "icon": "linux",
+          "label": "Kali Linux OS",
+          "accent": "cyan",
+          "pos": "right_1"
+        },
+        {
+          "time": 310.0,
+          "icon": "terminal",
+          "label": "Pentesting & Forensics",
+          "accent": "emerald",
+          "pos": "right_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_022",
+      "start": 320.02,
+      "end": 332.14,
+      "renderEnd": 332.14,
+      "narrationMeaning": "Another popular tool is NMAP, used for network discovery and security auditing \u2014 it helps professionals understand which devices and services are present in an authorized network environment.",
+      "badge": "TOOLS \u00b7 NMAP",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 25,
+        "endY": -25,
+        "startScale": 1.04,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_021_control_room.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_017_radar_scan.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.84,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "rotate_radar"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.74,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 320.02,
+          "icon": "radar",
+          "label": "Nmap Network Discovery",
+          "accent": "cyan",
+          "pos": "right_1"
+        },
+        {
+          "time": 326.5,
+          "icon": "server",
+          "label": "Open Ports & Services",
+          "accent": "emerald",
+          "pos": "right_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_023",
+      "start": 332.14,
+      "end": 344.06,
+      "renderEnd": 344.06,
+      "narrationMeaning": "Then there's Wireshark, a network protocol analyzer \u2014 it allows professionals to inspect network traffic and understand how devices and applications communicate.",
+      "badge": "TOOLS \u00b7 WIRESHARK",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "dolly_x",
+        "startX": -40,
+        "endX": 40,
+        "startScale": 1.04,
+        "endScale": 1.08
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_021_control_room.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_023_packet_stream.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.86,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "flow_pulse"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 332.14,
+          "icon": "wireshark",
+          "label": "Wireshark Analyzer",
+          "accent": "cyan",
+          "pos": "top_right"
+        },
+        {
+          "time": 338.0,
+          "icon": "network",
+          "label": "Deep Packet Inspection",
+          "accent": "indigo",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_024",
+      "start": 344.06,
+      "end": 358.32,
+      "renderEnd": 358.32,
+      "narrationMeaning": "Burp Suite is another widely used platform, particularly for web application security testing \u2014 it helps analyze how web applications handle requests, responses, sessions and other security-related components.",
+      "badge": "TOOLS \u00b7 BURP SUITE",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.11
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_021_control_room.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_024_intercept_proxy.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": -220,
+          "y": -10,
+          "scale": 0.66,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/infographics/scene_024_web_shield_lock.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 380,
+          "y": -20,
+          "scale": 0.56,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 344.06,
+          "icon": "burp",
+          "label": "Burp Suite Proxy",
+          "accent": "amber",
+          "pos": "top_left"
+        },
+        {
+          "time": 351.0,
+          "icon": "globe",
+          "label": "Requests \u00b7 Sessions \u00b7 Auth",
+          "accent": "cyan",
+          "pos": "bottom_left"
+        }
+      ]
+    },
+    {
+      "id": "scene_025",
+      "start": 358.32,
+      "end": 368.84,
+      "renderEnd": 368.84,
+      "narrationMeaning": "And finally, there's Metasploit, a penetration-testing framework used by security professionals to assess vulnerabilities in controlled and authorized environments.",
+      "badge": "TOOLS \u00b7 METASPLOIT",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.12
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_021_control_room.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_025_exploit_framework.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.56,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "lock_snap"
+        },
+        {
+          "src": "assets/infographics/scene_009_scope_boundary.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.86,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 358.32,
+          "icon": "metasploit",
+          "label": "Metasploit Framework",
+          "accent": "cyan",
+          "pos": "top_right"
+        },
+        {
+          "time": 363.5,
+          "icon": "shieldCheck",
+          "label": "Authorized Testing Only",
+          "accent": "emerald",
+          "pos": "bottom_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_026",
+      "start": 368.84,
+      "end": 394.62,
+      "renderEnd": 394.62,
+      "narrationMeaning": "These tools are powerful, but a tool doesn't make someone an ethical hacker \u2014 understanding networking, operating systems, programming, application security and responsible testing matters far more than knowing tool names; you could install every tool and still not understand how systems work.",
+      "badge": "CORE PRINCIPLE",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "pull_back",
+        "startScale": 1.14,
+        "endScale": 1.03
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -10,
+          "scale": 0.72,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_bright"
+        },
+        {
+          "src": "assets/infographics/scene_025_exploit_framework.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": -520,
+          "y": -140,
+          "scale": 0.34,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": "dim_inert",
+          "entrance": "scale_fade",
+          "hold": "orbit_slow_dim"
+        },
+        {
+          "src": "assets/infographics/scene_023_packet_stream.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 520,
+          "y": 140,
+          "scale": 0.38,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": "dim_inert",
+          "entrance": "scale_fade",
+          "hold": "orbit_slow_dim"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 368.84,
+          "icon": "brain",
+          "label": "Skills > Tools",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 378.0,
+          "icon": "network",
+          "label": "Networking & OS",
+          "accent": "indigo",
+          "pos": "left_2"
+        },
+        {
+          "time": 385.0,
+          "icon": "code",
+          "label": "Programming & Logic",
+          "accent": "emerald",
+          "pos": "left_3"
+        }
+      ]
+    },
+    {
+      "id": "scene_027",
+      "start": 394.62,
+      "end": 413.3,
+      "renderEnd": 413.3,
+      "narrationMeaning": "So where should you start? First, learn the fundamentals of computers and operating systems \u2014 files, processes, permissions, services \u2014 and get comfortable with Linux.",
+      "badge": "ROADMAP 01 \u00b7 OS & LINUX",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 40,
+        "endY": -10,
+        "startScale": 1.08,
+        "endScale": 1.05
+      },
+      "transition": {
+        "type": "continuous",
+        "duration": 0.35
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -120,
+          "y": 40,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_up",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_021_terminal_device.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 380,
+          "y": -60,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 394.62,
+          "icon": "cpu",
+          "label": "01 \u00b7 Computer Basics",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 402.0,
+          "icon": "linux",
+          "label": "Files \u00b7 Processes \u00b7 Linux",
+          "accent": "emerald",
+          "pos": "left_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_028",
+      "start": 413.3,
+      "end": 429.62,
+      "renderEnd": 429.62,
+      "narrationMeaning": "Second, learn networking \u2014 IP addresses, DNS, ports, TCP, UDP, HTTP, HTTPS \u2014 and how devices communicate.",
+      "badge": "ROADMAP 02 \u00b7 NETWORKING",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 20,
+        "endY": -20,
+        "startScale": 1.05,
+        "endScale": 1.07
+      },
+      "transition": {
+        "type": "continuous",
+        "duration": 0.35
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_028_protocol_layers.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 380,
+          "y": -80,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_3d"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -120,
+          "y": 40,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 413.3,
+          "icon": "network",
+          "label": "02 \u00b7 Networking Core",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 420.5,
+          "icon": "globe",
+          "label": "IP \u00b7 DNS \u00b7 TCP/UDP \u00b7 HTTPS",
+          "accent": "indigo",
+          "pos": "left_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_029",
+      "start": 429.62,
+      "end": 448.34,
+      "renderEnd": 448.34,
+      "narrationMeaning": "Third, learn basic programming \u2014 Python is a great starting point for automation and data processing, plus JavaScript, HTML and CSS, especially for web security.",
+      "badge": "ROADMAP 03 \u00b7 PROGRAMMING",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 20,
+        "endY": -25,
+        "startScale": 1.06,
+        "endScale": 1.08
+      },
+      "transition": {
+        "type": "continuous",
+        "duration": 0.35
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_029_code_brackets.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 380,
+          "y": -80,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -120,
+          "y": 40,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 429.62,
+          "icon": "python",
+          "label": "03 \u00b7 Python Automation",
+          "accent": "amber",
+          "pos": "left_1"
+        },
+        {
+          "time": 438.5,
+          "icon": "code",
+          "label": "HTML \u00b7 CSS \u00b7 JavaScript",
+          "accent": "cyan",
+          "pos": "left_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_030",
+      "start": 448.34,
+      "end": 467.98,
+      "renderEnd": 467.98,
+      "narrationMeaning": "Fourth, study web application security \u2014 authentication, authorization, sessions, input validation, secure configuration and common weaknesses; the OWASP Top 10 is a useful resource.",
+      "badge": "ROADMAP 04 \u00b7 WEB SECURITY",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 20,
+        "endY": -25,
+        "startScale": 1.07,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "continuous",
+        "duration": 0.35
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_024_web_shield_lock.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 380,
+          "y": -80,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -120,
+          "y": 40,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 448.34,
+          "icon": "shield",
+          "label": "04 \u00b7 Web App Security",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 458.0,
+          "icon": "owasp",
+          "label": "OWASP Top 10",
+          "accent": "emerald",
+          "pos": "left_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_031",
+      "start": 467.98,
+      "end": 486.88,
+      "renderEnd": 487.44,
+      "narrationMeaning": "Fifth, practice in legal cyber security labs \u2014 dedicated training environments where beginners can experiment, make mistakes and improve safely.",
+      "badge": "ROADMAP 05 \u00b7 LEGAL LABS",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "crane_up",
+        "startY": 20,
+        "endY": -25,
+        "startScale": 1.08,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "continuous",
+        "duration": 0.35
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_031_training_lab.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 380,
+          "y": -80,
+          "scale": 0.5,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_3d"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -120,
+          "y": 40,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 467.98,
+          "icon": "flask",
+          "label": "05 \u00b7 Legal Cyber Labs",
+          "accent": "emerald",
+          "pos": "left_1"
+        },
+        {
+          "time": 476.0,
+          "icon": "shieldCheck",
+          "label": "Experiment Safely",
+          "accent": "cyan",
+          "pos": "left_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_032",
+      "start": 487.44,
+      "end": 500.66,
+      "renderEnd": 500.66,
+      "narrationMeaning": "And finally, develop the habit of documenting everything \u2014 a professional assessment is about explaining problems clearly and helping developers fix them.",
+      "badge": "ROADMAP 06 \u00b7 DOCUMENTATION",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "pull_back",
+        "startScale": 1.12,
+        "endScale": 1.03
+      },
+      "transition": {
+        "type": "hard-cut",
+        "duration": 0.12
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -120,
+          "y": 40,
+          "scale": 0.78,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_020_report_document.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 380,
+          "y": -80,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_3d"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 487.44,
+          "icon": "fileText",
+          "label": "06 \u00b7 Document Everything",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 494.5,
+          "icon": "checkCircle",
+          "label": "Help Developers Fix",
+          "accent": "emerald",
+          "pos": "left_2"
+        }
+      ]
+    },
+    {
+      "id": "scene_033",
+      "start": 500.66,
+      "end": 530.84,
+      "renderEnd": 530.84,
+      "narrationMeaning": "Now, the difference between ethical hacking and illegal hacking isn't the software \u2014 the same tool can be used by a professional with authorization or by someone attempting unauthorized access; what matters is permission, scope, intent and how the technology is used; never test without explicit authorization.",
+      "badge": "ETHICS & AUTHORIZATION",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "orbit",
+        "startRotateY": -3.0,
+        "endRotateY": 3.0,
+        "startScale": 1.04,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_003_neutral_studio_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_025_exploit_framework.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": 0,
+          "y": -230,
+          "scale": 0.32,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_013_balance_scale.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "global",
+          "zIndex": 40,
+          "x": 0,
+          "y": 20,
+          "scale": 0.74,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 500.66,
+          "icon": "scale",
+          "label": "Same Tool \u00b7 Different Intent",
+          "accent": "amber",
+          "pos": "left_1"
+        },
+        {
+          "time": 512.0,
+          "icon": "checkCircle",
+          "label": "Authorized = Ethical",
+          "accent": "cyan",
+          "pos": "left_2"
+        },
+        {
+          "time": 521.0,
+          "icon": "alert",
+          "label": "Unauthorized = Illegal",
+          "accent": "rose",
+          "pos": "right_1"
+        }
+      ]
+    },
+    {
+      "id": "scene_034",
+      "start": 530.84,
+      "end": 547.34,
+      "renderEnd": 547.34,
+      "narrationMeaning": "If you want to develop real skills, use your own systems, dedicated practice environments and authorized programs \u2014 cybersecurity is a field built on trust, and professionals are expected to respect it.",
+      "badge": "BUILT ON TRUST",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_008_vault_environment.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_031_training_lab.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "floodfill",
+          "zIndex": 30,
+          "x": -520,
+          "y": 10,
+          "scale": 0.44,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_034_handshake_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 0,
+          "y": -10,
+          "scale": 0.64,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 520,
+          "y": 10,
+          "scale": 0.44,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 530.84,
+          "icon": "flask",
+          "label": "Your Own Labs",
+          "accent": "cyan",
+          "pos": "top_left"
+        },
+        {
+          "time": 539.0,
+          "icon": "shieldCheck",
+          "label": "Built on Trust",
+          "accent": "emerald",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_035",
+      "start": 547.34,
+      "end": 570.98,
+      "renderEnd": 571.52,
+      "narrationMeaning": "Let's bring everything together \u2014 ethical hacking is about understanding how systems can fail, identifying weaknesses before attackers do, and helping organizations build stronger security; it combines networking, programming, operating systems, problem-solving, analytical thinking and responsible research.",
+      "badge": "SUMMARY",
+      "scrim": 0.25,
+      "svg": null,
+      "camera": {
+        "move": "orbit",
+        "startRotateY": -2.5,
+        "endRotateY": 2.5,
+        "startScale": 1.04,
+        "endScale": 1.1
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_001_abstract_tech_void.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/infographics/scene_006_network_nodes.png",
+          "category": "INFOGRAPHIC ASSET",
+          "keyMode": "global",
+          "zIndex": 30,
+          "x": 0,
+          "y": -20,
+          "scale": 0.7,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -480,
+          "y": -20,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_034_handshake_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 480,
+          "y": -20,
+          "scale": 0.48,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 547.34,
+          "icon": "shieldCheck",
+          "label": "Prevent Attacks",
+          "accent": "cyan",
+          "pos": "left_1"
+        },
+        {
+          "time": 558.0,
+          "icon": "brain",
+          "label": "Problem-Solving",
+          "accent": "indigo",
+          "pos": "left_2"
+        },
+        {
+          "time": 564.5,
+          "icon": "checkCircle",
+          "label": "Responsible Research",
+          "accent": "emerald",
+          "pos": "right_1"
+        }
+      ]
+    },
+    {
+      "id": "scene_036",
+      "start": 571.52,
+      "end": 585.98,
+      "renderEnd": 585.98,
+      "narrationMeaning": "You don't need to become an expert overnight \u2014 start with the fundamentals, build small projects, practice in safe environments, understand the technology, and think like a security professional rather than collecting tools.",
+      "badge": null,
+      "scrim": 0.35,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.11
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_036_sunrise_tech_horizon.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/atmosphere/scene_036_gold_particles.png",
+          "category": "ATMOSPHERIC ASSET",
+          "keyMode": "global",
+          "zIndex": 20,
+          "x": 0,
+          "y": 0,
+          "scale": 1.08,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.85,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "drift_up"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 260,
+          "y": 20,
+          "scale": 0.72,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -340,
+          "y": 50,
+          "scale": 0.64,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 571.52,
+          "icon": "layers",
+          "label": "Start With Fundamentals",
+          "accent": "amber",
+          "pos": "top_left"
+        },
+        {
+          "time": 578.5,
+          "icon": "brain",
+          "label": "Think Like a Defender",
+          "accent": "cyan",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_037",
+      "start": 585.98,
+      "end": 594.38,
+      "renderEnd": 594.38,
+      "narrationMeaning": "The future of technology depends not only on the people who build digital systems, but also on the people who know how to protect them.",
+      "badge": null,
+      "scrim": 0.35,
+      "svg": null,
+      "camera": {
+        "move": "push_in",
+        "startScale": 1.03,
+        "endScale": 1.09
+      },
+      "transition": {
+        "type": "cross-dissolve",
+        "duration": 0.45
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_036_sunrise_tech_horizon.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -460,
+          "y": 40,
+          "scale": 0.6,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_left",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_037_laptop_closed.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -170,
+          "y": 80,
+          "scale": 0.38,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 170,
+          "y": 40,
+          "scale": 0.42,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_006_analyst_silhouette.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 460,
+          "y": 40,
+          "scale": 0.6,
+          "flipX": true,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "slide_right",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 585.98,
+          "icon": "code",
+          "label": "System Builders",
+          "accent": "cyan",
+          "pos": "top_left"
+        },
+        {
+          "time": 590.2,
+          "icon": "shieldCheck",
+          "label": "System Protectors",
+          "accent": "amber",
+          "pos": "top_right"
+        }
+      ]
+    },
+    {
+      "id": "scene_038",
+      "start": 594.38,
+      "end": 609.08,
+      "renderEnd": 609.08,
+      "narrationMeaning": "If you're interested in cyber security, ethical hacking, software development and AI-powered technology, subscribe \u2014 we'll explore these subjects step by step, from fundamentals to advanced concepts. See you in the next video.",
+      "badge": null,
+      "scrim": 0.4,
+      "svg": "subscribe_cta",
+      "camera": {
+        "move": "pull_back",
+        "startScale": 1.12,
+        "endScale": 1.03
+      },
+      "transition": {
+        "type": "none",
+        "duration": 0.0
+      },
+      "layers": [
+        {
+          "src": "assets/backgrounds/scene_036_sunrise_tech_horizon.png",
+          "category": "BACKGROUND PLATE",
+          "keyMode": "none",
+          "zIndex": 10,
+          "x": 0,
+          "y": 0,
+          "scale": 1.05,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "none",
+          "hold": "bg_ken_burns"
+        },
+        {
+          "src": "assets/atmosphere/scene_036_gold_particles.png",
+          "category": "ATMOSPHERIC ASSET",
+          "keyMode": "global",
+          "zIndex": 20,
+          "x": 0,
+          "y": 0,
+          "scale": 1.08,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 0.85,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "drift_up"
+        },
+        {
+          "src": "assets/foreground/scene_001_shield_icon.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": -480,
+          "y": 60,
+          "scale": 0.5,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "pulse_calm"
+        },
+        {
+          "src": "assets/foreground/scene_027_roadmap_steps.png",
+          "category": "FOREGROUND CUTOUT",
+          "keyMode": "floodfill",
+          "zIndex": 40,
+          "x": 460,
+          "y": 80,
+          "scale": 0.56,
+          "flipX": false,
+          "anchor": "50% 50%",
+          "opacity": 1.0,
+          "filter": null,
+          "entrance": "scale_fade",
+          "hold": "float_calm"
+        }
+      ],
+      "subBeats": [
+        {
+          "time": 594.38,
+          "icon": "shield",
+          "label": "Cybersecurity",
+          "accent": "amber",
+          "pos": "col_1"
+        },
+        {
+          "time": 598.5,
+          "icon": "code",
+          "label": "Software Dev",
+          "accent": "cyan",
+          "pos": "col_2"
+        },
+        {
+          "time": 602.0,
+          "icon": "cpu",
+          "label": "AI Technology",
+          "accent": "indigo",
+          "pos": "col_3"
+        }
+      ]
+    }
+  ]
+}

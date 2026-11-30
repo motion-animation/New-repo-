@@ -1,0 +1,828 @@
+1
+00:00:00,000 --> 00:00:01,760
+What is ethical hacking?
+
+2
+00:00:02,520 --> 00:00:04,980
+Understanding cyber security from zero.
+
+3
+00:00:05,520 --> 00:00:11,280
+Imagine waking up one morning and discovering that your email account has been accessed by someone else.
+
+4
+00:00:11,620 --> 00:00:18,120
+Your private information, personal photos, important documents, and even your financial accounts could be at risk.
+
+5
+00:00:18,580 --> 00:00:23,340
+Now imagine a company facing the same situation but on a much larger scale.
+
+6
+00:00:23,860 --> 00:00:27,780
+Thousands of customers could be affected, important systems could stop working,
+
+7
+00:00:27,780 --> 00:00:30,560
+and sensitive information could be exposed.
+
+8
+00:00:31,260 --> 00:00:34,100
+This is why cyber security matters.
+
+9
+00:00:34,780 --> 00:00:36,180
+But here's an interesting question.
+
+10
+00:00:36,680 --> 00:00:42,080
+What if the people who understand how hackers think were actually hired to protect systems from hackers?
+
+11
+00:00:42,660 --> 00:00:44,780
+That's where ethical hacking comes in.
+
+12
+00:00:45,380 --> 00:00:50,000
+Ethical hacking is the practice of testing computer systems, applications, and networks
+
+13
+00:00:50,000 --> 00:00:54,560
+to identify security weaknesses before malicious attackers can exploit them.
+
+14
+00:00:54,560 --> 00:00:59,320
+In simple words, ethical hackers use their technical knowledge to find vulnerabilities
+
+15
+00:00:59,320 --> 00:01:01,400
+and help organizations fix them.
+
+16
+00:01:01,780 --> 00:01:07,140
+Think of it like hiring someone to inspect the doors, windows, locks, and security cameras of a building.
+
+17
+00:01:07,580 --> 00:01:10,380
+Their job isn't to break into the building or steal anything.
+
+18
+00:01:10,840 --> 00:01:14,760
+Their job is to identify weak points so the owner can improve security.
+
+19
+00:01:15,260 --> 00:01:21,200
+The same concept applies to digital systems, websites, mobile applications, cloud platforms,
+
+20
+00:01:21,200 --> 00:01:26,460
+computer networks, and online services all contain different components that need protection.
+
+21
+00:01:26,900 --> 00:01:30,240
+Even a small security mistake can create serious problems.
+
+22
+00:01:30,780 --> 00:01:35,280
+Ethical hackers help discover those mistakes in a controlled and authorized environment.
+
+23
+00:01:35,800 --> 00:01:39,260
+But before going deeper, let's understand the different types of hackers.
+
+24
+00:01:39,780 --> 00:01:43,300
+You might have heard terms like White Hat, Black Hat, and Grey Hat.
+
+25
+00:01:43,800 --> 00:01:46,200
+These terms describe different approaches to hacking.
+
+26
+00:01:46,900 --> 00:01:50,600
+White Hat hackers are cyber security professionals who work with permission.
+
+27
+00:01:50,600 --> 00:01:55,080
+They test systems, identify vulnerabilities, document their findings,
+
+28
+00:01:55,420 --> 00:01:57,700
+and help organizations improve their security.
+
+29
+00:01:58,160 --> 00:02:01,340
+They might work for technology companies, cyber security firms,
+
+30
+00:02:01,660 --> 00:02:04,140
+financial institutions, or government organizations.
+
+31
+00:02:04,640 --> 00:02:06,340
+Their objective is protection.
+
+32
+00:02:07,040 --> 00:02:10,539
+Black Hat hackers use their technical knowledge for malicious purposes.
+
+33
+00:02:11,000 --> 00:02:15,360
+They may attempt unauthorized access, steal information, disrupt services,
+
+34
+00:02:15,620 --> 00:02:17,500
+or misuse compromised systems.
+
+35
+00:02:17,500 --> 00:02:21,280
+Their activities can cause financial damage, privacy violations,
+
+36
+00:02:21,700 --> 00:02:23,300
+and serious security incidents.
+
+37
+00:02:23,780 --> 00:02:25,500
+Then there are Grey Hat hackers.
+
+38
+00:02:26,000 --> 00:02:29,780
+Grey Hat hackers generally fall somewhere between these two categories.
+
+39
+00:02:30,420 --> 00:02:32,640
+Their intentions may not always be malicious,
+
+40
+00:02:33,140 --> 00:02:35,540
+but they can still test systems without permission.
+
+41
+00:02:36,080 --> 00:02:37,900
+And that's an important distinction.
+
+42
+00:02:38,380 --> 00:02:43,640
+Having good intentions doesn't automatically make unauthorized access legal or ethical.
+
+43
+00:02:44,100 --> 00:02:45,280
+Permission matters.
+
+44
+00:02:45,780 --> 00:02:49,740
+A genuine ethical hacker works within clearly defined boundaries
+
+45
+00:02:49,740 --> 00:02:52,940
+and has authorization to test the systems involved.
+
+46
+00:02:53,420 --> 00:02:56,300
+So, what does an ethical hacker actually do?
+
+47
+00:02:56,860 --> 00:03:00,520
+The process usually begins with understanding the system being tested.
+
+48
+00:03:01,000 --> 00:03:03,420
+This could be a website, a mobile application,
+
+49
+00:03:03,840 --> 00:03:06,460
+an internal network, or a cloud-based service.
+
+50
+00:03:06,920 --> 00:03:10,400
+Before testing begins, the organization defines the scope.
+
+51
+00:03:10,880 --> 00:03:14,020
+The scope explains exactly which systems can be tested,
+
+52
+00:03:14,020 --> 00:03:17,740
+what activities are allowed, what limitations must be followed,
+
+53
+00:03:18,000 --> 00:03:19,980
+and when the assessment can take place.
+
+54
+00:03:20,360 --> 00:03:23,840
+This is extremely important because cybersecurity testing
+
+55
+00:03:23,840 --> 00:03:27,460
+must never affect systems outside the authorized environment.
+
+56
+00:03:28,020 --> 00:03:29,880
+After that comes reconnaissance.
+
+57
+00:03:30,360 --> 00:03:32,920
+Reconnaissance means collecting relevant information
+
+58
+00:03:32,920 --> 00:03:35,340
+about the target system within the approved scope.
+
+59
+00:03:35,900 --> 00:03:38,540
+For example, a security professional might identify
+
+60
+00:03:38,540 --> 00:03:40,420
+publicly documented technologies,
+
+61
+00:03:40,880 --> 00:03:43,320
+application components, or available services.
+
+62
+00:03:43,320 --> 00:03:46,440
+The purpose is to understand the system's structure
+
+63
+00:03:46,440 --> 00:03:50,180
+and identify areas that may require closer security assessment.
+
+64
+00:03:50,880 --> 00:03:52,880
+Next comes vulnerability assessment.
+
+65
+00:03:53,400 --> 00:03:55,780
+A vulnerability is a weakness in software,
+
+66
+00:03:56,160 --> 00:03:59,180
+configuration, architecture, or security practices
+
+67
+00:03:59,180 --> 00:04:01,180
+that could potentially create a risk.
+
+68
+00:04:01,620 --> 00:04:04,200
+Some common examples include outdated software,
+
+69
+00:04:04,700 --> 00:04:07,560
+weak access controls, insecure configurations,
+
+70
+00:04:08,020 --> 00:04:10,380
+and improper handling of sensitive information.
+
+71
+00:04:10,380 --> 00:04:13,840
+Ethical hackers examine these areas using a combination
+
+72
+00:04:13,840 --> 00:04:17,640
+of security tools, technical knowledge, and manual analysis.
+
+73
+00:04:18,260 --> 00:04:20,300
+Once a potential weakness is identified,
+
+74
+00:04:20,740 --> 00:04:22,260
+the next step is validation.
+
+75
+00:04:22,820 --> 00:04:25,360
+Finding something that looks suspicious isn't enough.
+
+76
+00:04:25,980 --> 00:04:27,920
+Security professionals need to understand
+
+77
+00:04:27,920 --> 00:04:30,700
+whether the issue is real, how serious it is,
+
+78
+00:04:30,960 --> 00:04:32,880
+and what conditions are required for it
+
+79
+00:04:32,880 --> 00:04:34,240
+to become a security risk.
+
+80
+00:04:34,680 --> 00:04:37,600
+Testing takes place only within the agreed authorization
+
+81
+00:04:37,600 --> 00:04:38,840
+and safety boundaries.
+
+82
+00:04:39,480 --> 00:04:42,140
+After the assessment, everything is documented.
+
+83
+00:04:42,620 --> 00:04:45,520
+The final report explains the vulnerabilities discovered,
+
+84
+00:04:45,920 --> 00:04:49,740
+their potential impact, their severity, and recommended solutions.
+
+85
+00:04:50,180 --> 00:04:53,960
+This report is one of the most valuable parts of the entire process
+
+86
+00:04:53,960 --> 00:04:57,500
+because discovering a vulnerability is only half the job.
+
+87
+00:04:57,960 --> 00:05:01,340
+Helping the organization fix it is what makes the work meaningful.
+
+88
+00:05:01,840 --> 00:05:04,600
+Now let's talk about the tools used in ethical hacking.
+
+89
+00:05:05,140 --> 00:05:08,040
+One of the most well-known cybersecurity operating systems
+
+90
+00:05:08,040 --> 00:05:09,080
+is Cali Linux.
+
+91
+00:05:09,500 --> 00:05:12,080
+Cali Linux is a Linux distribution designed
+
+92
+00:05:12,080 --> 00:05:14,660
+for penetration testing, security research,
+
+93
+00:05:15,020 --> 00:05:16,140
+and digital forensics.
+
+94
+00:05:16,560 --> 00:05:19,340
+It includes a wide collection of security-related tools.
+
+95
+00:05:20,020 --> 00:05:21,960
+Another popular tool is NMAP.
+
+96
+00:05:22,420 --> 00:05:25,660
+NMAP is used for network discovery and security auditing.
+
+97
+00:05:26,060 --> 00:05:28,380
+It helps professionals understand which devices
+
+98
+00:05:28,380 --> 00:05:31,680
+and services are present in an authorized network environment.
+
+99
+00:05:32,140 --> 00:05:33,480
+Then there's Wireshark.
+
+100
+00:05:33,880 --> 00:05:36,560
+Wireshark is a network protocol analyzer.
+
+101
+00:05:36,560 --> 00:05:39,960
+It allows security professionals to inspect network traffic
+
+102
+00:05:39,960 --> 00:05:43,560
+and understand how different devices and applications communicate.
+
+103
+00:05:44,060 --> 00:05:46,320
+Burp Suite is another widely used platform,
+
+104
+00:05:46,560 --> 00:05:49,220
+particularly for web application security testing.
+
+105
+00:05:49,640 --> 00:05:53,180
+It helps professionals analyze how web applications handle requests,
+
+106
+00:05:53,740 --> 00:05:57,740
+responses, sessions, and other important security-related components.
+
+107
+00:05:58,320 --> 00:06:00,140
+And finally, there's Metasploit.
+
+108
+00:06:00,480 --> 00:06:02,860
+Metasploit is a penetration testing framework
+
+109
+00:06:02,860 --> 00:06:05,820
+used by security professionals to assess vulnerabilities
+
+110
+00:06:05,820 --> 00:06:08,320
+in controlled and authorized environments.
+
+111
+00:06:08,840 --> 00:06:12,020
+These tools are powerful, but remember something important.
+
+112
+00:06:12,500 --> 00:06:15,160
+A tool doesn't make someone an ethical hacker.
+
+113
+00:06:15,800 --> 00:06:18,180
+Understanding networking, operating systems,
+
+114
+00:06:18,660 --> 00:06:20,560
+programming, application security,
+
+115
+00:06:20,840 --> 00:06:22,500
+and responsible testing practices
+
+116
+00:06:22,500 --> 00:06:26,480
+is much more important than simply knowing the names of popular tools.
+
+117
+00:06:26,940 --> 00:06:29,800
+You could install every cybersecurity tool available
+
+118
+00:06:29,800 --> 00:06:31,920
+and still have very little understanding
+
+119
+00:06:31,920 --> 00:06:34,220
+of how computer systems actually work.
+
+120
+00:06:34,620 --> 00:06:37,360
+So, if you're interested in becoming an ethical hacker,
+
+121
+00:06:37,820 --> 00:06:38,520
+where should you start?
+
+122
+00:06:39,020 --> 00:06:42,720
+First, learn the fundamentals of computers and operating systems.
+
+123
+00:06:43,080 --> 00:06:46,980
+Understand how files, processes, permissions, and services work.
+
+124
+00:06:47,480 --> 00:06:48,640
+Get comfortable with Linux
+
+125
+00:06:48,640 --> 00:06:51,200
+because many cybersecurity tools and workflows
+
+126
+00:06:51,200 --> 00:06:52,720
+use Linux environments.
+
+127
+00:06:53,300 --> 00:06:54,880
+Second, learn networking.
+
+128
+00:06:54,880 --> 00:07:03,260
+Understand IP addresses, DNS, ports, TCP, UDP, HTTP, HTTPS,
+
+129
+00:07:03,780 --> 00:07:05,780
+and how devices communicate with each other.
+
+130
+00:07:06,180 --> 00:07:08,800
+Networking is one of the foundations of cybersecurity.
+
+131
+00:07:09,620 --> 00:07:11,480
+Third, learn basic programming.
+
+132
+00:07:12,020 --> 00:07:13,700
+Python is a great starting point
+
+133
+00:07:13,700 --> 00:07:15,780
+because it can help you understand automation,
+
+134
+00:07:16,260 --> 00:07:18,560
+data processing, and how software works.
+
+135
+00:07:18,900 --> 00:07:20,800
+You should also become familiar with JavaScript
+
+136
+00:07:20,800 --> 00:07:24,440
+and basic web technologies like HTML and CSS.
+
+137
+00:07:24,880 --> 00:07:27,740
+Especially if you're interested in web application security.
+
+138
+00:07:28,340 --> 00:07:30,820
+Fourth, study web application security.
+
+139
+00:07:31,360 --> 00:07:34,520
+Learn about authentication, authorization, sessions,
+
+140
+00:07:35,080 --> 00:07:37,400
+input validation, secure configuration,
+
+141
+00:07:37,820 --> 00:07:40,080
+and common application security weaknesses.
+
+142
+00:07:40,680 --> 00:07:43,380
+The OOSP top 10 is a useful resource
+
+143
+00:07:43,380 --> 00:07:45,320
+for understanding important categories
+
+144
+00:07:45,320 --> 00:07:47,300
+of web application security risks.
+
+145
+00:07:47,980 --> 00:07:50,960
+Fifth, practice in legal cyber security labs.
+
+146
+00:07:51,480 --> 00:07:53,440
+There are dedicated training environments
+
+147
+00:07:53,440 --> 00:07:55,600
+where beginners can learn security concepts
+
+148
+00:07:55,600 --> 00:07:57,420
+without targeting real systems
+
+149
+00:07:57,420 --> 00:07:59,500
+or putting anyone's data at risk.
+
+150
+00:07:59,920 --> 00:08:01,680
+You can experiment, make mistakes,
+
+151
+00:08:02,180 --> 00:08:03,200
+understand vulnerabilities,
+
+152
+00:08:03,760 --> 00:08:05,420
+and improve your technical skills
+
+153
+00:08:05,420 --> 00:08:06,880
+in a controlled environment.
+
+154
+00:08:07,440 --> 00:08:09,320
+And finally, develop the habit
+
+155
+00:08:09,320 --> 00:08:10,980
+of documenting everything.
+
+156
+00:08:11,520 --> 00:08:13,160
+A professional security assessment
+
+157
+00:08:13,160 --> 00:08:15,100
+isn't just about technical findings.
+
+158
+00:08:15,620 --> 00:08:17,780
+It's also about explaining problems clearly
+
+159
+00:08:17,780 --> 00:08:20,660
+and helping developers understand how to fix them.
+
+160
+00:08:20,660 --> 00:08:23,340
+Now, there's one more thing we need to discuss.
+
+161
+00:08:23,960 --> 00:08:25,680
+The difference between ethical hacking
+
+162
+00:08:25,680 --> 00:08:27,060
+and illegal hacking.
+
+163
+00:08:27,540 --> 00:08:30,160
+The difference isn't simply the software being used.
+
+164
+00:08:30,560 --> 00:08:32,460
+The same security tool could be used
+
+165
+00:08:32,460 --> 00:08:34,860
+by a professional during an authorized assessment
+
+166
+00:08:34,860 --> 00:08:37,679
+or by someone attempting unauthorized access.
+
+167
+00:08:38,120 --> 00:08:41,320
+What matters is permission, scope, intent,
+
+168
+00:08:41,320 --> 00:08:43,559
+and how the technology is used.
+
+169
+00:08:43,980 --> 00:08:46,320
+Never test a website, application,
+
+170
+00:08:46,780 --> 00:08:48,440
+network, or online account
+
+171
+00:08:48,440 --> 00:08:50,400
+without explicit authorization.
+
+172
+00:08:50,840 --> 00:08:53,560
+If you want to develop real cyber security skills,
+
+173
+00:08:54,020 --> 00:08:55,180
+use your own systems,
+
+174
+00:08:55,580 --> 00:08:56,980
+dedicated practice environments,
+
+175
+00:08:57,380 --> 00:08:59,260
+and authorized security programs.
+
+176
+00:08:59,700 --> 00:09:02,500
+Cyber security is a field built on trust,
+
+177
+00:09:03,000 --> 00:09:04,800
+and professional security researchers
+
+178
+00:09:04,800 --> 00:09:06,820
+are expected to respect that trust.
+
+179
+00:09:07,340 --> 00:09:09,380
+So, let's bring everything together.
+
+180
+00:09:09,880 --> 00:09:11,760
+Ethical hacking is about understanding
+
+181
+00:09:11,760 --> 00:09:13,640
+how digital systems can fail,
+
+182
+00:09:14,100 --> 00:09:15,140
+identifying weaknesses
+
+183
+00:09:15,140 --> 00:09:17,860
+before malicious attackers take advantage of them
+
+184
+00:09:17,860 --> 00:09:20,820
+and helping organizations build stronger security.
+
+185
+00:09:21,200 --> 00:09:23,280
+It combines networking, programming,
+
+186
+00:09:23,700 --> 00:09:25,660
+operating systems, problem solving,
+
+187
+00:09:26,120 --> 00:09:28,460
+analytical thinking, and responsible research.
+
+188
+00:09:29,000 --> 00:09:30,980
+You don't need to become an expert overnight.
+
+189
+00:09:31,520 --> 00:09:32,760
+Start with the fundamentals.
+
+190
+00:09:33,400 --> 00:09:34,500
+Build small projects.
+
+191
+00:09:35,060 --> 00:09:36,640
+Practice in safe environments.
+
+192
+00:09:37,200 --> 00:09:39,540
+Understand the technology behind the tools.
+
+193
+00:09:40,160 --> 00:09:42,160
+And most importantly, learn to think
+
+194
+00:09:42,160 --> 00:09:43,600
+like a security professional
+
+195
+00:09:43,600 --> 00:09:45,980
+rather than simply collecting hacking tools.
+
+196
+00:09:45,980 --> 00:09:47,960
+Because the future of technology
+
+197
+00:09:47,960 --> 00:09:49,480
+depends not only on the people
+
+198
+00:09:49,480 --> 00:09:50,880
+who build digital systems,
+
+199
+00:09:51,200 --> 00:09:53,960
+but also on the people who know how to protect them.
+
+200
+00:09:54,380 --> 00:09:56,180
+If you're interested in cyber security,
+
+201
+00:09:56,560 --> 00:09:58,440
+ethical hacking, software development,
+
+202
+00:09:58,720 --> 00:10:00,280
+and AI-powered technology,
+
+203
+00:10:00,660 --> 00:10:01,640
+subscribe to the channel.
+
+204
+00:10:01,900 --> 00:10:03,500
+We're going to explore these subjects
+
+205
+00:10:03,500 --> 00:10:05,680
+step-by-step from the fundamentals
+
+206
+00:10:05,680 --> 00:10:07,300
+to more advanced concepts.
+
+207
+00:10:07,960 --> 00:10:09,080
+I'll see you in the next video.
+

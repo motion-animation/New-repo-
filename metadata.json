@@ -1,0 +1,13 @@
+{
+  "title": "What Is Ethical Hacking? Understanding Cybersecurity From Zero",
+  "description": "A complete beginner-friendly documentary explaining ethical hacking, White Hat vs Black Hat vs Grey Hat hackers, the 5-step penetration testing workflow, core tools (Kali Linux, Nmap, Wireshark, Burp Suite, Metasploit), and a 6-step learning roadmap.",
+  "tags": [
+    "ethical hacking",
+    "cybersecurity",
+    "cybersecurity for beginners",
+    "white hat hacker",
+    "penetration testing",
+    "kali linux"
+  ],
+  "thumbnail": "public/assets/backgrounds/scene_001_abstract_tech_void.png"
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "scene_id": "scene_001",
+    "time": "00:00:00.100",
+    "file": "sfx/ambient_hum_01.mp3",
+    "type": "ambient_hum",
+    "description": "Deep calm sub-bass documentary pad under opening hook",
+    "duration_estimate_sec": 4.8
+  },
+  {
+    "scene_id": "scene_002",
+    "time": "00:00:05.520",
+    "file": "sfx/impact_01.mp3",
+    "type": "impact",
+    "description": "Crisp metallic lock-snap impact as padlock cracks open",
+    "duration_estimate_sec": 0.9
+  },
+  {
+    "scene_id": "scene_003",
+    "time": "00:00:11.620",
+    "file": "sfx/whoosh_01.mp3",
+    "type": "whoosh",
+    "description": "Soft airy whoosh on lateral document stack dolly",
+    "duration_estimate_sec": 0.8
+  },
+  {
+    "scene_id": "scene_004",
+    "time": "00:00:18.580",
+    "file": "sfx/riser_01.mp3",
+    "type": "riser",
+    "description": "Low tension riser as camera pulls back to server room scale",
+    "duration_estimate_sec": 2.2
+  },
+  {
+    "scene_id": "scene_005",
+    "time": "00:00:31.260",
+    "file": "sfx/chime_01.mp3",
+    "type": "chime",
+    "description": "Warm resolving harmonic chime on protected blue cube",
+    "duration_estimate_sec": 1.4
+  },
+  {
+    "scene_id": "scene_007",
+    "time": "00:00:45.380",
+    "file": "sfx/chime_02.mp3",
+    "type": "chime",
+    "description": "Clean glass bell chime on ethical hacking definition beat",
+    "duration_estimate_sec": 1.1
+  },
+  {
+    "scene_id": "scene_008",
+    "time": "00:01:01.780",
+    "file": "sfx/ambient_hum_02.mp3",
+    "type": "ambient_hum",
+    "description": "Quiet metallic vault room tone under inspection analogy",
+    "duration_estimate_sec": 6.0
+  },
+  {
+    "scene_id": "scene_010",
+    "time": "00:01:35.800",
+    "file": "sfx/whoosh_02.mp3",
+    "type": "whoosh",
+    "description": "Soft transitional whoosh introducing the three hacker types",
+    "duration_estimate_sec": 0.7
+  },
+  {
+    "scene_id": "scene_011",
+    "time": "00:01:46.900",
+    "file": "sfx/chime_01.mp3",
+    "type": "chime",
+    "description": "Clean positive chime for White Hat section",
+    "duration_estimate_sec": 1.0
+  },
+  {
+    "scene_id": "scene_012",
+    "time": "00:02:07.040",
+    "file": "sfx/glitch_01.mp3",
+    "type": "glitch",
+    "description": "Subtle digital static glitch + low thud for Black Hat breach",
+    "duration_estimate_sec": 0.8
+  },
+  {
+    "scene_id": "scene_013",
+    "time": "00:02:23.780",
+    "file": "sfx/click_01.mp3",
+    "type": "click",
+    "description": "Precision mechanical scale-balance click on permission beat",
+    "duration_estimate_sec": 0.5
+  },
+  {
+    "scene_id": "scene_015",
+    "time": "00:02:56.860",
+    "file": "sfx/whoosh_01.mp3",
+    "type": "whoosh",
+    "description": "Soft whoosh entering 5-step process walkthrough",
+    "duration_estimate_sec": 0.8
+  },
+  {
+    "scene_id": "scene_016",
+    "time": "00:03:06.920",
+    "file": "sfx/click_01.mp3",
+    "type": "click",
+    "description": "Clean UI lock-in click as scope boundary tightens",
+    "duration_estimate_sec": 0.5
+  },
+  {
+    "scene_id": "scene_017",
+    "time": "00:03:28.020",
+    "file": "sfx/ambient_hum_01.mp3",
+    "type": "ambient_hum",
+    "description": "Soft radar pulse bed during reconnaissance",
+    "duration_estimate_sec": 4.0
+  },
+  {
+    "scene_id": "scene_018",
+    "time": "00:03:50.880",
+    "file": "sfx/click_01.mp3",
+    "type": "click",
+    "description": "Subtle focus-lock click on isolated vulnerability bug",
+    "duration_estimate_sec": 0.4
+  },
+  {
+    "scene_id": "scene_020",
+    "time": "00:04:39.480",
+    "file": "sfx/chime_02.mp3",
+    "type": "chime",
+    "description": "Resolving chime on final assessment report",
+    "duration_estimate_sec": 1.2
+  },
+  {
+    "scene_id": "scene_021",
+    "time": "00:05:01.840",
+    "file": "sfx/whoosh_02.mp3",
+    "type": "whoosh",
+    "description": "Whoosh into tools section (Kali Linux)",
+    "duration_estimate_sec": 0.7
+  },
+  {
+    "scene_id": "scene_025",
+    "time": "00:05:58.320",
+    "file": "sfx/click_01.mp3",
+    "type": "click",
+    "description": "Modular block snap click inside scope boundary",
+    "duration_estimate_sec": 0.5
+  },
+  {
+    "scene_id": "scene_026",
+    "time": "00:06:08.840",
+    "file": "sfx/chime_01.mp3",
+    "type": "chime",
+    "description": "Thesis chime: tools don't make the hacker",
+    "duration_estimate_sec": 1.3
+  },
+  {
+    "scene_id": "scene_027",
+    "time": "00:06:34.620",
+    "file": "sfx/whoosh_01.mp3",
+    "type": "whoosh",
+    "description": "Upward tracking whoosh onto Roadmap Step 1",
+    "duration_estimate_sec": 0.8
+  },
+  {
+    "scene_id": "scene_032",
+    "time": "00:08:07.440",
+    "file": "sfx/chime_02.mp3",
+    "type": "chime",
+    "description": "Completion chime at top of 6-step roadmap",
+    "duration_estimate_sec": 1.4
+  },
+  {
+    "scene_id": "scene_034",
+    "time": "00:08:50.840",
+    "file": "sfx/ambient_hum_02.mp3",
+    "type": "ambient_hum",
+    "description": "Warm trust-centered ambient pad under vault handshake",
+    "duration_estimate_sec": 5.5
+  },
+  {
+    "scene_id": "scene_036",
+    "time": "00:09:31.520",
+    "file": "sfx/riser_01.mp3",
+    "type": "riser",
+    "description": "Gentle uplifting swell into sunrise encouragement",
+    "duration_estimate_sec": 2.0
+  },
+  {
+    "scene_id": "scene_038",
+    "time": "00:09:54.380",
+    "file": "sfx/chime_01.mp3",
+    "type": "chime",
+    "description": "Clean CTA chime as subscribe button appears",
+    "duration_estimate_sec": 1.5
+  }
+]
