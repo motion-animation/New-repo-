@@ -1,7 +1,5 @@
-'use strict';
-
-const fs = require('fs');
-const path = require('path');
+import fs from 'fs';
+import path from 'path';
 
 async function getAccessToken() {
   const clientId = process.env.YT_CLIENT_ID;
@@ -47,7 +45,7 @@ async function uploadVideoResumable(accessToken, videoPath, snippet, privacyStat
           title: snippet.title,
           description: snippet.description,
           tags: snippet.tags,
-          categoryId: '27', // Education
+          categoryId: '27',
         },
         status: {
           privacyStatus,

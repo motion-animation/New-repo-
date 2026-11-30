@@ -38,10 +38,15 @@ function startStaticServer(rootDir) {
 }
 
 async function main() {
-  const chunkId = String(process.env.CHUNK_ID || '001').padStart(3, '0');
-  const chunkStart = parseFloat(process.env.CHUNK_START || '0');
-  const chunkEnd = parseFloat(process.env.CHUNK_END || '6.09');
+  const chunkId = String(process.env.CHUNK_ID || '01').padStart(2, '0');
+  const sceneStart = parseInt(process.env.SCENE_START || '1', 10);
+  const sceneEnd = parseInt(process.env.SCENE_END || '5', 10);
   const fps = parseInt(process.env.FPS || '30', 10);
+  const totalDur = 609.1;
+  const step = totalDur / 100;
+
+  const chunkStart = (sceneStart - 1) * step;
+  const chunkEnd = sceneEnd === 100 ? totalDur : sceneEnd * step;
 
   const projectRoot = path.resolve(__dirname, '..');
   const publicDir = path.join(projectRoot, 'public');
@@ -52,7 +57,7 @@ async function main() {
   const endFrame = Math.round(chunkEnd * fps);
   const totalFrames = endFrame - startFrame;
 
-  console.log(`[chunk-${chunkId}] Loading scenes/scene_${chunkId}.html (${totalFrames} frames, ${chunkStart}s -> ${chunkEnd}s @ ${fps}fps)`);
+  console.log(`[chunk-${chunkId}] Rendering scenes ${sceneStart}..${sceneEnd} (${totalFrames} frames, ${chunkStart.toFixed(2)}s -> ${chunkEnd.toFixed(2)}s @ ${fps}fps)`);
 
   const { server, port } = await startStaticServer(publicDir);
   const browser = await puppeteer.launch({
@@ -70,13 +75,19 @@ async function main() {
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 3840, height: 2160, deviceScaleFactor: 1 });
-    await page.goto(`http://127.0.0.1:${port}/scenes/scene_${chunkId}.html`, { waitUntil: 'networkidle0', timeout: 120000 });
 
-    await page.waitForFunction(() => window.__READY__ === true, { timeout: 60000 });
-
+    let loadedSceneIdx = -1;
     for (let i = 0; i < totalFrames; i++) {
       const globalFrame = startFrame + i;
       const t = globalFrame / fps;
+      const sIdx = Math.min(100, Math.max(1, Math.floor(t / step) + 1));
+
+      if (sIdx !== loadedSceneIdx) {
+        const sid = String(sIdx).padStart(3, '0');
+        await page.goto(`http://127.0.0.1:${port}/scenes/scene_${sid}.html`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+        await page.waitForFunction(() => window.__READY__ === true, { timeout: 30000 });
+        loadedSceneIdx = sIdx;
+      }
 
       await page.evaluate((timeSec) => {
         return new Promise((resolve) => {
@@ -89,11 +100,11 @@ async function main() {
       await page.screenshot({
         path: path.join(outDir, frameName),
         type: 'jpeg',
-        quality: 95,
+        quality: 92,
       });
 
-      if ((i + 1) % 60 === 0 || i + 1 === totalFrames) {
-        console.log(`[chunk-${chunkId}] Captured ${i + 1}/${totalFrames} frames (t=${t.toFixed(2)}s)`);
+      if ((i + 1) % 150 === 0 || i + 1 === totalFrames) {
+        console.log(`[chunk-${chunkId}] Captured ${i + 1}/${totalFrames} frames (scene_${String(sIdx).padStart(3, '0')}, t=${t.toFixed(2)}s)`);
       }
     }
   } finally {
