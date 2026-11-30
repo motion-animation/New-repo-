@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=3840, height=2160, initial-scale=1.0" />
+  <title>Scene 085</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../editorial.css" />
+</head>
+<body>
+  <main id="viewport">
+    <div class="dot-grid"></div>
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+    <div class="film-grain"></div>
+
+    <div id="corner-brand">
+      <svg width="42" height="42" viewBox="0 0 24 24" fill="none" style="color:#D97757;"><path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="currentColor"/></svg>
+      <span>ETHICAL HACKING</span>
+    </div>
+    <div id="corner-scene-label">07 / TRUST &amp; ETHICS</div>
+
+    <div id="camera-rig" class="camera-rig">
+      
+            <div id="outro-wrap" style="text-align:center;max-width:2500px;margin-top:-60px;">
+              <div style="margin:0 auto 72px;width:220px;height:220px;border-radius:64px;background:#141413;color:#D97757;display:flex;align-items:center;justify-content:center;" class="shadow-editorial">
+                <svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/></svg>
+              </div>
+              <h2 class="serif" style="font-size:210px;line-height:1.0;letter-spacing:-0.02em;color:#141413;font-weight:400;">Permission Defines the Line</h2>
+              <p style="font-size:56px;color:#6B6A65;margin:36px 0 84px;">The same security tool could be used</p>
+              <div style="display:inline-flex;align-items:center;gap:28px;padding:34px 72px;border-radius:9999px;background:#141413;color:#F5F4EF;" class="shadow-editorial">
+                <span style="width:24px;height:24px;border-radius:50%;background:#D97757;"></span>
+                <span class="mono" style="font-size:40px;letter-spacing:0.06em;">ETHICAL HACKING SERIES</span>
+              </div>
+            </div>
+    </div>
+
+    <div id="captions-wrap">
+      <p id="caption-text" style="opacity:0;"></p>
+    </div>
+
+    <div id="progress-track">
+      <div id="video-progress-bar" style="width:0%;"></div>
+    </div>
+  </main>
+
+  <script>
+    const CHUNK_START = 511.64;
+    const CHUNK_END = 517.74;
+    const TOTAL_DUR = 609.1;
+    const SUBS = [{"id": 164, "start": 510.56, "end": 512.46, "text": "The same security tool could be used"}, {"id": 165, "start": 512.46, "end": 514.86, "text": "by a professional during an authorized assessment"}, {"id": 166, "start": 514.86, "end": 517.679, "text": "or by someone attempting unauthorized access."}];
+    const CMD_TEXT = "policy verify --consent=written --safe-harbor";
+    const LAYOUT = 4;
+    const DIR = 1;
+
+    const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
+    const easeInOut = (t) => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2,3)/2; };
+
+    window.setFrame = function(globalTime) {
+      const localT = Math.max(0, globalTime - CHUNK_START);
+      const dur = Math.max(0.1, CHUNK_END - CHUNK_START);
+      const p = clamp(localT / dur);
+      const e = easeInOut(p);
+
+      // Progress bar
+      document.getElementById('video-progress-bar').style.width = ((globalTime / TOTAL_DUR) * 100).toFixed(2) + '%';
+
+      // Smooth 3D Camera Motion
+      const rig = document.getElementById('camera-rig');
+      if (LAYOUT === 1) {
+        const rx = lerp(10, 6, e) + Math.sin(localT * 1.1) * 0.8;
+        const ry = lerp(-9 * DIR, 5 * DIR, e) + Math.cos(localT * 0.9) * 0.8;
+        rig.style.transform = `scale(${lerp(0.95, 1.02, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        const typed = document.getElementById('typed-cmd');
+        if (typed) {
+          const chars = Math.floor(clamp(localT / 3.2) * CMD_TEXT.length);
+          typed.textContent = CMD_TEXT.slice(0, chars);
+        }
+      } else if (LAYOUT === 2) {
+        const rx = lerp(7, 4, e);
+        const ry = lerp(8 * DIR, -6 * DIR, e);
+        rig.style.transform = `scale(${lerp(0.96, 1.03, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        const line = document.getElementById('spline-line');
+        if (line) line.setAttribute('stroke-dashoffset', String(lerp(1400, 0, easeOut(localT / 2.2))));
+        const pop = document.getElementById('pop-dark');
+        if (pop) {
+          const pe = easeOut(localT / 0.7);
+          pop.style.opacity = String(pe);
+          pop.style.transform = `translate3d(0, ${(Math.sin(localT * 1.8) * 8).toFixed(1)}px, 0) scale(${lerp(0.9, 1.0, pe).toFixed(4)})`;
+        }
+      } else if (LAYOUT === 3) {
+        rig.style.transform = `scale(${lerp(0.97, 1.02, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.2) * 6).toFixed(1)}px, 0)`;
+        ['p1','p2','p3'].forEach((id, idx) => {
+          const el = document.getElementById(id);
+          if (el) {
+            const ce = easeOut((localT - idx * 0.25) / 0.6);
+            el.style.opacity = String(ce);
+            el.style.transform = `translate3d(0, ${(lerp(40, 0, ce) + Math.sin(localT * 1.5 + idx) * 6).toFixed(1)}px, 0)`;
+          }
+        });
+      } else {
+        rig.style.transform = `scale(${lerp(0.97, 1.04, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.1) * 8).toFixed(1)}px, 0)`;
+      }
+
+      // Captions
+      const cap = document.getElementById('caption-text');
+      let cur = null;
+      for (const s of SUBS) {
+        if (globalTime >= s.start && globalTime <= s.end) { cur = s; break; }
+      }
+      if (cur) {
+        cap.textContent = cur.text;
+        const fi = clamp((globalTime - cur.start) / 0.14);
+        const fo = clamp((cur.end - globalTime) / 0.14);
+        cap.style.opacity = String(Math.min(fi, fo));
+      } else {
+        cap.style.opacity = '0';
+      }
+    };
+
+    window.__READY__ = true;
+    window.setFrame(CHUNK_START);
+  </script>
+</body>
+</html>

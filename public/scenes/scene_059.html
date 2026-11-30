@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=3840, height=2160, initial-scale=1.0" />
+  <title>Scene 059</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../editorial.css" />
+</head>
+<body>
+  <main id="viewport">
+    <div class="dot-grid"></div>
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+    <div class="film-grain"></div>
+
+    <div id="corner-brand">
+      <svg width="42" height="42" viewBox="0 0 24 24" fill="none" style="color:#D97757;"><path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="currentColor"/></svg>
+      <span>ETHICAL HACKING</span>
+    </div>
+    <div id="corner-scene-label">05 / TOOLKIT</div>
+
+    <div id="camera-rig" class="camera-rig">
+      
+        <div style="width:2880px;margin-top:-70px;">
+          <div style="text-align:center;margin-bottom:92px;">
+            <span class="mono" style="font-size:30px;letter-spacing:0.22em;color:#D97757;text-transform:uppercase;">05 / TOOLKIT</span>
+            <h2 class="serif" style="font-size:140px;line-height:1.05;margin-top:16px;">Core Tools &amp; Mindset</h2>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:56px;">
+            <div id="p1" class="shadow-editorial" style="padding:72px;border-radius:48px;background:#FFFFFF;border:2px solid rgba(20,20,19,0.10);">
+              <div style="width:116px;height:116px;border-radius:32px;background:#F3DFD7;color:#D97757;display:flex;align-items:center;justify-content:center;margin-bottom:48px;">
+                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c-2.5 0-4 2-4 5 0 1.5.5 3 .5 3s-3 3-3 6c0 2 1.5 3.5 3 4h7c1.5-.5 3-2 3-4 0-3-3-6-3-6s.5-1.5.5-3c0-3-1.5-5-4-5Z"/></svg>
+              </div>
+              <h3 class="serif" style="font-size:74px;line-height:1.1;margin-bottom:20px;">Kali Linux &amp; Nmap</h3>
+              <p style="font-size:36px;color:#6B6A65;line-height:1.45;">Structured, authorized security testing built on clear methodology.</p>
+            </div>
+            <div id="p2" class="shadow-editorial" style="padding:72px;border-radius:48px;background:#FFFFFF;border:2px solid rgba(20,20,19,0.10);">
+              <div style="width:116px;height:116px;border-radius:32px;background:#F5F4EF;color:#141413;border:2px solid rgba(20,20,19,0.10);display:flex;align-items:center;justify-content:center;margin-bottom:48px;">
+                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.5 5.5"/></svg>
+              </div>
+              <h3 class="serif" style="font-size:74px;line-height:1.1;margin-bottom:20px;">Wireshark &amp; Burp Suite</h3>
+              <p style="font-size:36px;color:#6B6A65;line-height:1.45;">Every action stays strictly inside signed scope and safe boundaries.</p>
+            </div>
+            <div id="p3" class="shadow-editorial" style="padding:72px;border-radius:48px;background:#FFFFFF;border:2px solid rgba(20,20,19,0.10);">
+              <div style="width:116px;height:116px;border-radius:32px;background:rgba(94,122,107,0.16);color:#5E7A6B;display:flex;align-items:center;justify-content:center;margin-bottom:48px;">
+                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 16c4 0 5-10 10-10 2 0 2 5 4 7 1.5 1.5 3 3 4 3"/><path d="M3 19h18"/></svg>
+              </div>
+              <h3 class="serif" style="font-size:74px;line-height:1.1;margin-bottom:20px;">Skills Matter &gt; Tools</h3>
+              <p style="font-size:36px;color:#6B6A65;line-height:1.45;">Clear documentation helps engineering teams ship real fixes fast.</p>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <div id="captions-wrap">
+      <p id="caption-text" style="opacity:0;"></p>
+    </div>
+
+    <div id="progress-track">
+      <div id="video-progress-bar" style="width:0%;"></div>
+    </div>
+  </main>
+
+  <script>
+    const CHUNK_START = 353.28;
+    const CHUNK_END = 359.37;
+    const TOTAL_DUR = 609.1;
+    const SUBS = [{"id": 106, "start": 353.74, "end": 357.74, "text": "responses, sessions, and other important security-related components."}, {"id": 107, "start": 358.32, "end": 360.14, "text": "And finally, there's Metasploit."}];
+    const CMD_TEXT = "nmap -sV -sC --open 10.0.4.0/24";
+    const LAYOUT = 3;
+    const DIR = 1;
+
+    const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
+    const easeInOut = (t) => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2,3)/2; };
+
+    window.setFrame = function(globalTime) {
+      const localT = Math.max(0, globalTime - CHUNK_START);
+      const dur = Math.max(0.1, CHUNK_END - CHUNK_START);
+      const p = clamp(localT / dur);
+      const e = easeInOut(p);
+
+      // Progress bar
+      document.getElementById('video-progress-bar').style.width = ((globalTime / TOTAL_DUR) * 100).toFixed(2) + '%';
+
+      // Smooth 3D Camera Motion
+      const rig = document.getElementById('camera-rig');
+      if (LAYOUT === 1) {
+        const rx = lerp(10, 6, e) + Math.sin(localT * 1.1) * 0.8;
+        const ry = lerp(-9 * DIR, 5 * DIR, e) + Math.cos(localT * 0.9) * 0.8;
+        rig.style.transform = `scale(${lerp(0.95, 1.02, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        const typed = document.getElementById('typed-cmd');
+        if (typed) {
+          const chars = Math.floor(clamp(localT / 3.2) * CMD_TEXT.length);
+          typed.textContent = CMD_TEXT.slice(0, chars);
+        }
+      } else if (LAYOUT === 2) {
+        const rx = lerp(7, 4, e);
+        const ry = lerp(8 * DIR, -6 * DIR, e);
+        rig.style.transform = `scale(${lerp(0.96, 1.03, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        const line = document.getElementById('spline-line');
+        if (line) line.setAttribute('stroke-dashoffset', String(lerp(1400, 0, easeOut(localT / 2.2))));
+        const pop = document.getElementById('pop-dark');
+        if (pop) {
+          const pe = easeOut(localT / 0.7);
+          pop.style.opacity = String(pe);
+          pop.style.transform = `translate3d(0, ${(Math.sin(localT * 1.8) * 8).toFixed(1)}px, 0) scale(${lerp(0.9, 1.0, pe).toFixed(4)})`;
+        }
+      } else if (LAYOUT === 3) {
+        rig.style.transform = `scale(${lerp(0.97, 1.02, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.2) * 6).toFixed(1)}px, 0)`;
+        ['p1','p2','p3'].forEach((id, idx) => {
+          const el = document.getElementById(id);
+          if (el) {
+            const ce = easeOut((localT - idx * 0.25) / 0.6);
+            el.style.opacity = String(ce);
+            el.style.transform = `translate3d(0, ${(lerp(40, 0, ce) + Math.sin(localT * 1.5 + idx) * 6).toFixed(1)}px, 0)`;
+          }
+        });
+      } else {
+        rig.style.transform = `scale(${lerp(0.97, 1.04, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.1) * 8).toFixed(1)}px, 0)`;
+      }
+
+      // Captions
+      const cap = document.getElementById('caption-text');
+      let cur = null;
+      for (const s of SUBS) {
+        if (globalTime >= s.start && globalTime <= s.end) { cur = s; break; }
+      }
+      if (cur) {
+        cap.textContent = cur.text;
+        const fi = clamp((globalTime - cur.start) / 0.14);
+        const fo = clamp((cur.end - globalTime) / 0.14);
+        cap.style.opacity = String(Math.min(fi, fo));
+      } else {
+        cap.style.opacity = '0';
+      }
+    };
+
+    window.__READY__ = true;
+    window.setFrame(CHUNK_START);
+  </script>
+</body>
+</html>

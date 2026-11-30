@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=3840, height=2160, initial-scale=1.0" />
+  <title>Scene 028</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../editorial.css" />
+</head>
+<body>
+  <main id="viewport">
+    <div class="dot-grid"></div>
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+    <div class="film-grain"></div>
+
+    <div id="corner-brand">
+      <svg width="42" height="42" viewBox="0 0 24 24" fill="none" style="color:#D97757;"><path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="currentColor"/></svg>
+      <span>ETHICAL HACKING</span>
+    </div>
+    <div id="corner-scene-label">03 / CLASSIFICATION</div>
+
+    <div id="camera-rig" class="camera-rig">
+      
+        <div id="spatial-wrap" style="position:relative;width:2760px;height:1380px;margin-top:-70px;transform-style:preserve-3d;">
+          <div class="shadow-editorial" style="width:100%;height:100%;background:#FFFFFF;border:2.5px solid rgba(20,20,19,0.10);border-radius:64px;padding:84px 96px;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+              <div>
+                <div class="mono" style="font-size:28px;color:#D97757;letter-spacing:0.14em;">03 / CLASSIFICATION</div>
+                <h2 class="serif" style="font-size:108px;line-height:1.02;margin-top:12px;">Permission matters. <span style="font-style:italic;color:#D97757;"></span></h2>
+              </div>
+              <div style="width:116px;height:116px;border-radius:32px;background:#F3DFD7;color:#D97757;display:flex;align-items:center;justify-content:center;">
+                <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+            </div>
+            <svg viewBox="0 0 1200 320" style="width:100%;height:520px;overflow:visible;">
+              <defs>
+                <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#D97757" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <line x1="0" y1="90" x2="1200" y2="90" stroke="rgba(20,20,19,0.08)" stroke-dasharray="10 10" stroke-width="2"/>
+              <line x1="0" y1="210" x2="1200" y2="210" stroke="rgba(20,20,19,0.08)" stroke-dasharray="10 10" stroke-width="2"/>
+              <path d="M 0 270 C 180 260, 280 210, 440 185 C 620 155, 760 115, 940 65 C 1040 38, 1120 30, 1200 22 L 1200 320 L 0 320 Z" fill="url(#cg)"/>
+              <path id="spline-line" d="M 0 270 C 180 260, 280 210, 440 185 C 620 155, 760 115, 940 65 C 1040 38, 1120 30, 1200 22" fill="none" stroke="#D97757" stroke-width="8" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400"/>
+              <circle cx="1200" cy="22" r="14" fill="#D97757" stroke="#FFFFFF" stroke-width="5"/>
+            </svg>
+            <div class="mono" style="display:flex;justify-content:space-between;font-size:28px;color:#6B6A65;">
+              <span>RECON</span><span>ASSESSMENT</span><span>VALIDATION</span><span>REMEDIATION</span>
+            </div>
+          </div>
+          <div id="pop-dark" class="shadow-float-3d" style="position:absolute;left:-110px;bottom:-70px;width:960px;padding:48px 56px;border-radius:44px;background:#141413;color:#F5F4EF;border:2px solid rgba(255,255,255,0.10);">
+            <div class="mono" style="font-size:26px;color:#D97757;margin-bottom:22px;">● LIVE TRACE</div>
+            <div style="font-size:36px;line-height:1.5;">✓ White Hat (Authorized)<br/>✓ Black Hat (Malicious)</div>
+          </div>
+        </div>
+    </div>
+
+    <div id="captions-wrap">
+      <p id="caption-text" style="opacity:0;"></p>
+    </div>
+
+    <div id="progress-track">
+      <div id="video-progress-bar" style="width:0%;"></div>
+    </div>
+  </main>
+
+  <script>
+    const CHUNK_START = 164.46;
+    const CHUNK_END = 170.55;
+    const TOTAL_DUR = 609.1;
+    const SUBS = [{"id": 43, "start": 164.1, "end": 165.28, "text": "Permission matters."}, {"id": 44, "start": 165.78, "end": 169.74, "text": "A genuine ethical hacker works within clearly defined boundaries"}, {"id": 45, "start": 169.74, "end": 172.94, "text": "and has authorization to test the systems involved."}];
+    const CMD_TEXT = "auth_check --permission=explicit --scope=signed";
+    const LAYOUT = 2;
+    const DIR = -1;
+
+    const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const easeOut = (t) => 1 - Math.pow(1 - clamp(t), 3);
+    const easeInOut = (t) => { const x = clamp(t); return x < 0.5 ? 4*x*x*x : 1 - Math.pow(-2*x+2,3)/2; };
+
+    window.setFrame = function(globalTime) {
+      const localT = Math.max(0, globalTime - CHUNK_START);
+      const dur = Math.max(0.1, CHUNK_END - CHUNK_START);
+      const p = clamp(localT / dur);
+      const e = easeInOut(p);
+
+      // Progress bar
+      document.getElementById('video-progress-bar').style.width = ((globalTime / TOTAL_DUR) * 100).toFixed(2) + '%';
+
+      // Smooth 3D Camera Motion
+      const rig = document.getElementById('camera-rig');
+      if (LAYOUT === 1) {
+        const rx = lerp(10, 6, e) + Math.sin(localT * 1.1) * 0.8;
+        const ry = lerp(-9 * DIR, 5 * DIR, e) + Math.cos(localT * 0.9) * 0.8;
+        rig.style.transform = `scale(${lerp(0.95, 1.02, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        const typed = document.getElementById('typed-cmd');
+        if (typed) {
+          const chars = Math.floor(clamp(localT / 3.2) * CMD_TEXT.length);
+          typed.textContent = CMD_TEXT.slice(0, chars);
+        }
+      } else if (LAYOUT === 2) {
+        const rx = lerp(7, 4, e);
+        const ry = lerp(8 * DIR, -6 * DIR, e);
+        rig.style.transform = `scale(${lerp(0.96, 1.03, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+        const line = document.getElementById('spline-line');
+        if (line) line.setAttribute('stroke-dashoffset', String(lerp(1400, 0, easeOut(localT / 2.2))));
+        const pop = document.getElementById('pop-dark');
+        if (pop) {
+          const pe = easeOut(localT / 0.7);
+          pop.style.opacity = String(pe);
+          pop.style.transform = `translate3d(0, ${(Math.sin(localT * 1.8) * 8).toFixed(1)}px, 0) scale(${lerp(0.9, 1.0, pe).toFixed(4)})`;
+        }
+      } else if (LAYOUT === 3) {
+        rig.style.transform = `scale(${lerp(0.97, 1.02, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.2) * 6).toFixed(1)}px, 0)`;
+        ['p1','p2','p3'].forEach((id, idx) => {
+          const el = document.getElementById(id);
+          if (el) {
+            const ce = easeOut((localT - idx * 0.25) / 0.6);
+            el.style.opacity = String(ce);
+            el.style.transform = `translate3d(0, ${(lerp(40, 0, ce) + Math.sin(localT * 1.5 + idx) * 6).toFixed(1)}px, 0)`;
+          }
+        });
+      } else {
+        rig.style.transform = `scale(${lerp(0.97, 1.04, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.1) * 8).toFixed(1)}px, 0)`;
+      }
+
+      // Captions
+      const cap = document.getElementById('caption-text');
+      let cur = null;
+      for (const s of SUBS) {
+        if (globalTime >= s.start && globalTime <= s.end) { cur = s; break; }
+      }
+      if (cur) {
+        cap.textContent = cur.text;
+        const fi = clamp((globalTime - cur.start) / 0.14);
+        const fo = clamp((cur.end - globalTime) / 0.14);
+        cap.style.opacity = String(Math.min(fi, fo));
+      } else {
+        cap.style.opacity = '0';
+      }
+    };
+
+    window.__READY__ = true;
+    window.setFrame(CHUNK_START);
+  </script>
+</body>
+</html>
