@@ -1,0 +1,161 @@
+name: Render 4K Video & Auto-Upload (Unlisted)
+
+on:
+  workflow_dispatch:
+    inputs:
+      privacy_status:
+        description: 'YouTube privacy status for auto-upload'
+        required: false
+        default: 'unlisted'
+        type: choice
+        options:
+          - unlisted
+          - private
+      title:
+        description: 'Optional YouTube Title (leave blank to use metadata.json)'
+        required: false
+        default: ''
+      description:
+        description: 'Optional YouTube Description (leave blank to use metadata.json)'
+        required: false
+        default: ''
+      tags:
+        description: 'Optional comma-separated tags (leave blank to use metadata.json)'
+        required: false
+        default: ''
+  push:
+    paths:
+      - 'public/**'
+
+permissions:
+  contents: read
+
+jobs:
+  render-chunk:
+    name: Render Chunk ${{ matrix.chunk.id }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: true
+      matrix:
+        chunk:
+          - { id: "01", start: "0", end: "56" }
+          - { id: "02", start: "56", end: "112" }
+          - { id: "03", start: "112", end: "168" }
+          - { id: "04", start: "168", end: "224" }
+          - { id: "05", start: "224", end: "280" }
+          - { id: "06", start: "280", end: "336" }
+          - { id: "07", start: "336", end: "392" }
+          - { id: "08", start: "392", end: "448" }
+          - { id: "09", start: "448", end: "504" }
+          - { id: "10", start: "504", end: "560" }
+          - { id: "11", start: "560", end: "609.1" }
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Capture 4K frames for chunk ${{ matrix.chunk.id }}
+        env:
+          CHUNK_ID: ${{ matrix.chunk.id }}
+          CHUNK_START: ${{ matrix.chunk.start }}
+          CHUNK_END: ${{ matrix.chunk.end }}
+          FPS: '30'
+        run: node scripts/capture_frames.js
+
+      - name: Encode chunk ${{ matrix.chunk.id }} to MP4
+        run: |
+          chmod +x scripts/encode_chunk.sh
+          ./scripts/encode_chunk.sh "${{ matrix.chunk.id }}"
+
+      - name: Upload chunk-${{ matrix.chunk.id }} artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk.id }}
+          path: chunks/chunk_${{ matrix.chunk.id }}.mp4
+          retention-days: 3
+          if-no-files-found: error
+
+  merge:
+    name: Merge & Mux Final 4K + 360p Preview
+    needs: render-chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+
+      - name: Generate studio SFX automatically
+        run: python3 scripts/generate_sfx.py
+
+      - name: Verify all 11 chunks and mux audio + SFX
+        env:
+          EXPECTED_CHUNKS: '11'
+        run: |
+          chmod +x scripts/merge_and_mux.sh
+          ./scripts/merge_and_mux.sh
+
+      - name: Upload Final 4K Video
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-4k-video
+          path: output/final_4k.mp4
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Upload 360p Phone Preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-360p
+          path: output/preview_360p.mp4
+          retention-days: 7
+          if-no-files-found: error
+
+  upload-youtube:
+    name: Auto-Upload 4K to YouTube (Unlisted/Private)
+    needs: merge
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Download final-4k-video from merge job
+        uses: actions/download-artifact@v4
+        with:
+          name: final-4k-video
+          path: output
+
+      - name: Upload 4K Video to YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          INPUT_PRIVACY: ${{ github.event.inputs.privacy_status || 'unlisted' }}
+          INPUT_TITLE: ${{ github.event.inputs.title }}
+          INPUT_DESCRIPTION: ${{ github.event.inputs.description }}
+          INPUT_TAGS: ${{ github.event.inputs.tags }}
+        run: node scripts/upload_youtube.mjs

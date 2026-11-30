@@ -1,0 +1,1244 @@
+[
+  {
+    "id": 1,
+    "start": 0.0,
+    "end": 1.76,
+    "text": "What is ethical hacking?"
+  },
+  {
+    "id": 2,
+    "start": 2.52,
+    "end": 4.98,
+    "text": "Understanding cyber security from zero."
+  },
+  {
+    "id": 3,
+    "start": 5.52,
+    "end": 11.28,
+    "text": "Imagine waking up one morning and discovering that your email account has been accessed by someone else."
+  },
+  {
+    "id": 4,
+    "start": 11.62,
+    "end": 18.12,
+    "text": "Your private information, personal photos, important documents, and even your financial accounts could be at risk."
+  },
+  {
+    "id": 5,
+    "start": 18.58,
+    "end": 23.34,
+    "text": "Now imagine a company facing the same situation but on a much larger scale."
+  },
+  {
+    "id": 6,
+    "start": 23.86,
+    "end": 27.78,
+    "text": "Thousands of customers could be affected, important systems could stop working,"
+  },
+  {
+    "id": 7,
+    "start": 27.78,
+    "end": 30.56,
+    "text": "and sensitive information could be exposed."
+  },
+  {
+    "id": 8,
+    "start": 31.26,
+    "end": 34.1,
+    "text": "This is why cyber security matters."
+  },
+  {
+    "id": 9,
+    "start": 34.78,
+    "end": 36.18,
+    "text": "But here's an interesting question."
+  },
+  {
+    "id": 10,
+    "start": 36.68,
+    "end": 42.08,
+    "text": "What if the people who understand how hackers think were actually hired to protect systems from hackers?"
+  },
+  {
+    "id": 11,
+    "start": 42.66,
+    "end": 44.78,
+    "text": "That's where ethical hacking comes in."
+  },
+  {
+    "id": 12,
+    "start": 45.38,
+    "end": 50.0,
+    "text": "Ethical hacking is the practice of testing computer systems, applications, and networks"
+  },
+  {
+    "id": 13,
+    "start": 50.0,
+    "end": 54.56,
+    "text": "to identify security weaknesses before malicious attackers can exploit them."
+  },
+  {
+    "id": 14,
+    "start": 54.56,
+    "end": 59.32,
+    "text": "In simple words, ethical hackers use their technical knowledge to find vulnerabilities"
+  },
+  {
+    "id": 15,
+    "start": 59.32,
+    "end": 61.4,
+    "text": "and help organizations fix them."
+  },
+  {
+    "id": 16,
+    "start": 61.78,
+    "end": 67.14,
+    "text": "Think of it like hiring someone to inspect the doors, windows, locks, and security cameras of a building."
+  },
+  {
+    "id": 17,
+    "start": 67.58,
+    "end": 70.38,
+    "text": "Their job isn't to break into the building or steal anything."
+  },
+  {
+    "id": 18,
+    "start": 70.84,
+    "end": 74.76,
+    "text": "Their job is to identify weak points so the owner can improve security."
+  },
+  {
+    "id": 19,
+    "start": 75.26,
+    "end": 81.2,
+    "text": "The same concept applies to digital systems, websites, mobile applications, cloud platforms,"
+  },
+  {
+    "id": 20,
+    "start": 81.2,
+    "end": 86.46,
+    "text": "computer networks, and online services all contain different components that need protection."
+  },
+  {
+    "id": 21,
+    "start": 86.9,
+    "end": 90.24,
+    "text": "Even a small security mistake can create serious problems."
+  },
+  {
+    "id": 22,
+    "start": 90.78,
+    "end": 95.28,
+    "text": "Ethical hackers help discover those mistakes in a controlled and authorized environment."
+  },
+  {
+    "id": 23,
+    "start": 95.8,
+    "end": 99.26,
+    "text": "But before going deeper, let's understand the different types of hackers."
+  },
+  {
+    "id": 24,
+    "start": 99.78,
+    "end": 103.3,
+    "text": "You might have heard terms like White Hat, Black Hat, and Grey Hat."
+  },
+  {
+    "id": 25,
+    "start": 103.8,
+    "end": 106.2,
+    "text": "These terms describe different approaches to hacking."
+  },
+  {
+    "id": 26,
+    "start": 106.9,
+    "end": 110.6,
+    "text": "White Hat hackers are cyber security professionals who work with permission."
+  },
+  {
+    "id": 27,
+    "start": 110.6,
+    "end": 115.08,
+    "text": "They test systems, identify vulnerabilities, document their findings,"
+  },
+  {
+    "id": 28,
+    "start": 115.42,
+    "end": 117.7,
+    "text": "and help organizations improve their security."
+  },
+  {
+    "id": 29,
+    "start": 118.16,
+    "end": 121.34,
+    "text": "They might work for technology companies, cyber security firms,"
+  },
+  {
+    "id": 30,
+    "start": 121.66,
+    "end": 124.14,
+    "text": "financial institutions, or government organizations."
+  },
+  {
+    "id": 31,
+    "start": 124.64,
+    "end": 126.34,
+    "text": "Their objective is protection."
+  },
+  {
+    "id": 32,
+    "start": 127.04,
+    "end": 130.539,
+    "text": "Black Hat hackers use their technical knowledge for malicious purposes."
+  },
+  {
+    "id": 33,
+    "start": 131.0,
+    "end": 135.36,
+    "text": "They may attempt unauthorized access, steal information, disrupt services,"
+  },
+  {
+    "id": 34,
+    "start": 135.62,
+    "end": 137.5,
+    "text": "or misuse compromised systems."
+  },
+  {
+    "id": 35,
+    "start": 137.5,
+    "end": 141.28,
+    "text": "Their activities can cause financial damage, privacy violations,"
+  },
+  {
+    "id": 36,
+    "start": 141.7,
+    "end": 143.3,
+    "text": "and serious security incidents."
+  },
+  {
+    "id": 37,
+    "start": 143.78,
+    "end": 145.5,
+    "text": "Then there are Grey Hat hackers."
+  },
+  {
+    "id": 38,
+    "start": 146.0,
+    "end": 149.78,
+    "text": "Grey Hat hackers generally fall somewhere between these two categories."
+  },
+  {
+    "id": 39,
+    "start": 150.42,
+    "end": 152.64,
+    "text": "Their intentions may not always be malicious,"
+  },
+  {
+    "id": 40,
+    "start": 153.14,
+    "end": 155.54,
+    "text": "but they can still test systems without permission."
+  },
+  {
+    "id": 41,
+    "start": 156.08,
+    "end": 157.9,
+    "text": "And that's an important distinction."
+  },
+  {
+    "id": 42,
+    "start": 158.38,
+    "end": 163.64,
+    "text": "Having good intentions doesn't automatically make unauthorized access legal or ethical."
+  },
+  {
+    "id": 43,
+    "start": 164.1,
+    "end": 165.28,
+    "text": "Permission matters."
+  },
+  {
+    "id": 44,
+    "start": 165.78,
+    "end": 169.74,
+    "text": "A genuine ethical hacker works within clearly defined boundaries"
+  },
+  {
+    "id": 45,
+    "start": 169.74,
+    "end": 172.94,
+    "text": "and has authorization to test the systems involved."
+  },
+  {
+    "id": 46,
+    "start": 173.42,
+    "end": 176.3,
+    "text": "So, what does an ethical hacker actually do?"
+  },
+  {
+    "id": 47,
+    "start": 176.86,
+    "end": 180.52,
+    "text": "The process usually begins with understanding the system being tested."
+  },
+  {
+    "id": 48,
+    "start": 181.0,
+    "end": 183.42,
+    "text": "This could be a website, a mobile application,"
+  },
+  {
+    "id": 49,
+    "start": 183.84,
+    "end": 186.46,
+    "text": "an internal network, or a cloud-based service."
+  },
+  {
+    "id": 50,
+    "start": 186.92,
+    "end": 190.4,
+    "text": "Before testing begins, the organization defines the scope."
+  },
+  {
+    "id": 51,
+    "start": 190.88,
+    "end": 194.02,
+    "text": "The scope explains exactly which systems can be tested,"
+  },
+  {
+    "id": 52,
+    "start": 194.02,
+    "end": 197.74,
+    "text": "what activities are allowed, what limitations must be followed,"
+  },
+  {
+    "id": 53,
+    "start": 198.0,
+    "end": 199.98,
+    "text": "and when the assessment can take place."
+  },
+  {
+    "id": 54,
+    "start": 200.36,
+    "end": 203.84,
+    "text": "This is extremely important because cybersecurity testing"
+  },
+  {
+    "id": 55,
+    "start": 203.84,
+    "end": 207.46,
+    "text": "must never affect systems outside the authorized environment."
+  },
+  {
+    "id": 56,
+    "start": 208.02,
+    "end": 209.88,
+    "text": "After that comes reconnaissance."
+  },
+  {
+    "id": 57,
+    "start": 210.36,
+    "end": 212.92,
+    "text": "Reconnaissance means collecting relevant information"
+  },
+  {
+    "id": 58,
+    "start": 212.92,
+    "end": 215.34,
+    "text": "about the target system within the approved scope."
+  },
+  {
+    "id": 59,
+    "start": 215.9,
+    "end": 218.54,
+    "text": "For example, a security professional might identify"
+  },
+  {
+    "id": 60,
+    "start": 218.54,
+    "end": 220.42,
+    "text": "publicly documented technologies,"
+  },
+  {
+    "id": 61,
+    "start": 220.88,
+    "end": 223.32,
+    "text": "application components, or available services."
+  },
+  {
+    "id": 62,
+    "start": 223.32,
+    "end": 226.44,
+    "text": "The purpose is to understand the system's structure"
+  },
+  {
+    "id": 63,
+    "start": 226.44,
+    "end": 230.18,
+    "text": "and identify areas that may require closer security assessment."
+  },
+  {
+    "id": 64,
+    "start": 230.88,
+    "end": 232.88,
+    "text": "Next comes vulnerability assessment."
+  },
+  {
+    "id": 65,
+    "start": 233.4,
+    "end": 235.78,
+    "text": "A vulnerability is a weakness in software,"
+  },
+  {
+    "id": 66,
+    "start": 236.16,
+    "end": 239.18,
+    "text": "configuration, architecture, or security practices"
+  },
+  {
+    "id": 67,
+    "start": 239.18,
+    "end": 241.18,
+    "text": "that could potentially create a risk."
+  },
+  {
+    "id": 68,
+    "start": 241.62,
+    "end": 244.2,
+    "text": "Some common examples include outdated software,"
+  },
+  {
+    "id": 69,
+    "start": 244.7,
+    "end": 247.56,
+    "text": "weak access controls, insecure configurations,"
+  },
+  {
+    "id": 70,
+    "start": 248.02,
+    "end": 250.38,
+    "text": "and improper handling of sensitive information."
+  },
+  {
+    "id": 71,
+    "start": 250.38,
+    "end": 253.84,
+    "text": "Ethical hackers examine these areas using a combination"
+  },
+  {
+    "id": 72,
+    "start": 253.84,
+    "end": 257.64,
+    "text": "of security tools, technical knowledge, and manual analysis."
+  },
+  {
+    "id": 73,
+    "start": 258.26,
+    "end": 260.3,
+    "text": "Once a potential weakness is identified,"
+  },
+  {
+    "id": 74,
+    "start": 260.74,
+    "end": 262.26,
+    "text": "the next step is validation."
+  },
+  {
+    "id": 75,
+    "start": 262.82,
+    "end": 265.36,
+    "text": "Finding something that looks suspicious isn't enough."
+  },
+  {
+    "id": 76,
+    "start": 265.98,
+    "end": 267.92,
+    "text": "Security professionals need to understand"
+  },
+  {
+    "id": 77,
+    "start": 267.92,
+    "end": 270.7,
+    "text": "whether the issue is real, how serious it is,"
+  },
+  {
+    "id": 78,
+    "start": 270.96,
+    "end": 272.88,
+    "text": "and what conditions are required for it"
+  },
+  {
+    "id": 79,
+    "start": 272.88,
+    "end": 274.24,
+    "text": "to become a security risk."
+  },
+  {
+    "id": 80,
+    "start": 274.68,
+    "end": 277.6,
+    "text": "Testing takes place only within the agreed authorization"
+  },
+  {
+    "id": 81,
+    "start": 277.6,
+    "end": 278.84,
+    "text": "and safety boundaries."
+  },
+  {
+    "id": 82,
+    "start": 279.48,
+    "end": 282.14,
+    "text": "After the assessment, everything is documented."
+  },
+  {
+    "id": 83,
+    "start": 282.62,
+    "end": 285.52,
+    "text": "The final report explains the vulnerabilities discovered,"
+  },
+  {
+    "id": 84,
+    "start": 285.92,
+    "end": 289.74,
+    "text": "their potential impact, their severity, and recommended solutions."
+  },
+  {
+    "id": 85,
+    "start": 290.18,
+    "end": 293.96,
+    "text": "This report is one of the most valuable parts of the entire process"
+  },
+  {
+    "id": 86,
+    "start": 293.96,
+    "end": 297.5,
+    "text": "because discovering a vulnerability is only half the job."
+  },
+  {
+    "id": 87,
+    "start": 297.96,
+    "end": 301.34,
+    "text": "Helping the organization fix it is what makes the work meaningful."
+  },
+  {
+    "id": 88,
+    "start": 301.84,
+    "end": 304.6,
+    "text": "Now let's talk about the tools used in ethical hacking."
+  },
+  {
+    "id": 89,
+    "start": 305.14,
+    "end": 308.04,
+    "text": "One of the most well-known cybersecurity operating systems"
+  },
+  {
+    "id": 90,
+    "start": 308.04,
+    "end": 309.08,
+    "text": "is Cali Linux."
+  },
+  {
+    "id": 91,
+    "start": 309.5,
+    "end": 312.08,
+    "text": "Cali Linux is a Linux distribution designed"
+  },
+  {
+    "id": 92,
+    "start": 312.08,
+    "end": 314.66,
+    "text": "for penetration testing, security research,"
+  },
+  {
+    "id": 93,
+    "start": 315.02,
+    "end": 316.14,
+    "text": "and digital forensics."
+  },
+  {
+    "id": 94,
+    "start": 316.56,
+    "end": 319.34,
+    "text": "It includes a wide collection of security-related tools."
+  },
+  {
+    "id": 95,
+    "start": 320.02,
+    "end": 321.96,
+    "text": "Another popular tool is NMAP."
+  },
+  {
+    "id": 96,
+    "start": 322.42,
+    "end": 325.66,
+    "text": "NMAP is used for network discovery and security auditing."
+  },
+  {
+    "id": 97,
+    "start": 326.06,
+    "end": 328.38,
+    "text": "It helps professionals understand which devices"
+  },
+  {
+    "id": 98,
+    "start": 328.38,
+    "end": 331.68,
+    "text": "and services are present in an authorized network environment."
+  },
+  {
+    "id": 99,
+    "start": 332.14,
+    "end": 333.48,
+    "text": "Then there's Wireshark."
+  },
+  {
+    "id": 100,
+    "start": 333.88,
+    "end": 336.56,
+    "text": "Wireshark is a network protocol analyzer."
+  },
+  {
+    "id": 101,
+    "start": 336.56,
+    "end": 339.96,
+    "text": "It allows security professionals to inspect network traffic"
+  },
+  {
+    "id": 102,
+    "start": 339.96,
+    "end": 343.56,
+    "text": "and understand how different devices and applications communicate."
+  },
+  {
+    "id": 103,
+    "start": 344.06,
+    "end": 346.32,
+    "text": "Burp Suite is another widely used platform,"
+  },
+  {
+    "id": 104,
+    "start": 346.56,
+    "end": 349.22,
+    "text": "particularly for web application security testing."
+  },
+  {
+    "id": 105,
+    "start": 349.64,
+    "end": 353.18,
+    "text": "It helps professionals analyze how web applications handle requests,"
+  },
+  {
+    "id": 106,
+    "start": 353.74,
+    "end": 357.74,
+    "text": "responses, sessions, and other important security-related components."
+  },
+  {
+    "id": 107,
+    "start": 358.32,
+    "end": 360.14,
+    "text": "And finally, there's Metasploit."
+  },
+  {
+    "id": 108,
+    "start": 360.48,
+    "end": 362.86,
+    "text": "Metasploit is a penetration testing framework"
+  },
+  {
+    "id": 109,
+    "start": 362.86,
+    "end": 365.82,
+    "text": "used by security professionals to assess vulnerabilities"
+  },
+  {
+    "id": 110,
+    "start": 365.82,
+    "end": 368.32,
+    "text": "in controlled and authorized environments."
+  },
+  {
+    "id": 111,
+    "start": 368.84,
+    "end": 372.02,
+    "text": "These tools are powerful, but remember something important."
+  },
+  {
+    "id": 112,
+    "start": 372.5,
+    "end": 375.16,
+    "text": "A tool doesn't make someone an ethical hacker."
+  },
+  {
+    "id": 113,
+    "start": 375.8,
+    "end": 378.18,
+    "text": "Understanding networking, operating systems,"
+  },
+  {
+    "id": 114,
+    "start": 378.66,
+    "end": 380.56,
+    "text": "programming, application security,"
+  },
+  {
+    "id": 115,
+    "start": 380.84,
+    "end": 382.5,
+    "text": "and responsible testing practices"
+  },
+  {
+    "id": 116,
+    "start": 382.5,
+    "end": 386.48,
+    "text": "is much more important than simply knowing the names of popular tools."
+  },
+  {
+    "id": 117,
+    "start": 386.94,
+    "end": 389.8,
+    "text": "You could install every cybersecurity tool available"
+  },
+  {
+    "id": 118,
+    "start": 389.8,
+    "end": 391.92,
+    "text": "and still have very little understanding"
+  },
+  {
+    "id": 119,
+    "start": 391.92,
+    "end": 394.22,
+    "text": "of how computer systems actually work."
+  },
+  {
+    "id": 120,
+    "start": 394.62,
+    "end": 397.36,
+    "text": "So, if you're interested in becoming an ethical hacker,"
+  },
+  {
+    "id": 121,
+    "start": 397.82,
+    "end": 398.52,
+    "text": "where should you start?"
+  },
+  {
+    "id": 122,
+    "start": 399.02,
+    "end": 402.72,
+    "text": "First, learn the fundamentals of computers and operating systems."
+  },
+  {
+    "id": 123,
+    "start": 403.08,
+    "end": 406.98,
+    "text": "Understand how files, processes, permissions, and services work."
+  },
+  {
+    "id": 124,
+    "start": 407.48,
+    "end": 408.64,
+    "text": "Get comfortable with Linux"
+  },
+  {
+    "id": 125,
+    "start": 408.64,
+    "end": 411.2,
+    "text": "because many cybersecurity tools and workflows"
+  },
+  {
+    "id": 126,
+    "start": 411.2,
+    "end": 412.72,
+    "text": "use Linux environments."
+  },
+  {
+    "id": 127,
+    "start": 413.3,
+    "end": 414.88,
+    "text": "Second, learn networking."
+  },
+  {
+    "id": 128,
+    "start": 414.88,
+    "end": 423.26,
+    "text": "Understand IP addresses, DNS, ports, TCP, UDP, HTTP, HTTPS,"
+  },
+  {
+    "id": 129,
+    "start": 423.78,
+    "end": 425.78,
+    "text": "and how devices communicate with each other."
+  },
+  {
+    "id": 130,
+    "start": 426.18,
+    "end": 428.8,
+    "text": "Networking is one of the foundations of cybersecurity."
+  },
+  {
+    "id": 131,
+    "start": 429.62,
+    "end": 431.48,
+    "text": "Third, learn basic programming."
+  },
+  {
+    "id": 132,
+    "start": 432.02,
+    "end": 433.7,
+    "text": "Python is a great starting point"
+  },
+  {
+    "id": 133,
+    "start": 433.7,
+    "end": 435.78,
+    "text": "because it can help you understand automation,"
+  },
+  {
+    "id": 134,
+    "start": 436.26,
+    "end": 438.56,
+    "text": "data processing, and how software works."
+  },
+  {
+    "id": 135,
+    "start": 438.9,
+    "end": 440.8,
+    "text": "You should also become familiar with JavaScript"
+  },
+  {
+    "id": 136,
+    "start": 440.8,
+    "end": 444.44,
+    "text": "and basic web technologies like HTML and CSS."
+  },
+  {
+    "id": 137,
+    "start": 444.88,
+    "end": 447.74,
+    "text": "Especially if you're interested in web application security."
+  },
+  {
+    "id": 138,
+    "start": 448.34,
+    "end": 450.82,
+    "text": "Fourth, study web application security."
+  },
+  {
+    "id": 139,
+    "start": 451.36,
+    "end": 454.52,
+    "text": "Learn about authentication, authorization, sessions,"
+  },
+  {
+    "id": 140,
+    "start": 455.08,
+    "end": 457.4,
+    "text": "input validation, secure configuration,"
+  },
+  {
+    "id": 141,
+    "start": 457.82,
+    "end": 460.08,
+    "text": "and common application security weaknesses."
+  },
+  {
+    "id": 142,
+    "start": 460.68,
+    "end": 463.38,
+    "text": "The OOSP top 10 is a useful resource"
+  },
+  {
+    "id": 143,
+    "start": 463.38,
+    "end": 465.32,
+    "text": "for understanding important categories"
+  },
+  {
+    "id": 144,
+    "start": 465.32,
+    "end": 467.3,
+    "text": "of web application security risks."
+  },
+  {
+    "id": 145,
+    "start": 467.98,
+    "end": 470.96,
+    "text": "Fifth, practice in legal cyber security labs."
+  },
+  {
+    "id": 146,
+    "start": 471.48,
+    "end": 473.44,
+    "text": "There are dedicated training environments"
+  },
+  {
+    "id": 147,
+    "start": 473.44,
+    "end": 475.6,
+    "text": "where beginners can learn security concepts"
+  },
+  {
+    "id": 148,
+    "start": 475.6,
+    "end": 477.42,
+    "text": "without targeting real systems"
+  },
+  {
+    "id": 149,
+    "start": 477.42,
+    "end": 479.5,
+    "text": "or putting anyone's data at risk."
+  },
+  {
+    "id": 150,
+    "start": 479.92,
+    "end": 481.68,
+    "text": "You can experiment, make mistakes,"
+  },
+  {
+    "id": 151,
+    "start": 482.18,
+    "end": 483.2,
+    "text": "understand vulnerabilities,"
+  },
+  {
+    "id": 152,
+    "start": 483.76,
+    "end": 485.42,
+    "text": "and improve your technical skills"
+  },
+  {
+    "id": 153,
+    "start": 485.42,
+    "end": 486.88,
+    "text": "in a controlled environment."
+  },
+  {
+    "id": 154,
+    "start": 487.44,
+    "end": 489.32,
+    "text": "And finally, develop the habit"
+  },
+  {
+    "id": 155,
+    "start": 489.32,
+    "end": 490.98,
+    "text": "of documenting everything."
+  },
+  {
+    "id": 156,
+    "start": 491.52,
+    "end": 493.16,
+    "text": "A professional security assessment"
+  },
+  {
+    "id": 157,
+    "start": 493.16,
+    "end": 495.1,
+    "text": "isn't just about technical findings."
+  },
+  {
+    "id": 158,
+    "start": 495.62,
+    "end": 497.78,
+    "text": "It's also about explaining problems clearly"
+  },
+  {
+    "id": 159,
+    "start": 497.78,
+    "end": 500.66,
+    "text": "and helping developers understand how to fix them."
+  },
+  {
+    "id": 160,
+    "start": 500.66,
+    "end": 503.34,
+    "text": "Now, there's one more thing we need to discuss."
+  },
+  {
+    "id": 161,
+    "start": 503.96,
+    "end": 505.68,
+    "text": "The difference between ethical hacking"
+  },
+  {
+    "id": 162,
+    "start": 505.68,
+    "end": 507.06,
+    "text": "and illegal hacking."
+  },
+  {
+    "id": 163,
+    "start": 507.54,
+    "end": 510.16,
+    "text": "The difference isn't simply the software being used."
+  },
+  {
+    "id": 164,
+    "start": 510.56,
+    "end": 512.46,
+    "text": "The same security tool could be used"
+  },
+  {
+    "id": 165,
+    "start": 512.46,
+    "end": 514.86,
+    "text": "by a professional during an authorized assessment"
+  },
+  {
+    "id": 166,
+    "start": 514.86,
+    "end": 517.679,
+    "text": "or by someone attempting unauthorized access."
+  },
+  {
+    "id": 167,
+    "start": 518.12,
+    "end": 521.32,
+    "text": "What matters is permission, scope, intent,"
+  },
+  {
+    "id": 168,
+    "start": 521.32,
+    "end": 523.559,
+    "text": "and how the technology is used."
+  },
+  {
+    "id": 169,
+    "start": 523.98,
+    "end": 526.32,
+    "text": "Never test a website, application,"
+  },
+  {
+    "id": 170,
+    "start": 526.78,
+    "end": 528.44,
+    "text": "network, or online account"
+  },
+  {
+    "id": 171,
+    "start": 528.44,
+    "end": 530.4,
+    "text": "without explicit authorization."
+  },
+  {
+    "id": 172,
+    "start": 530.84,
+    "end": 533.56,
+    "text": "If you want to develop real cyber security skills,"
+  },
+  {
+    "id": 173,
+    "start": 534.02,
+    "end": 535.18,
+    "text": "use your own systems,"
+  },
+  {
+    "id": 174,
+    "start": 535.58,
+    "end": 536.98,
+    "text": "dedicated practice environments,"
+  },
+  {
+    "id": 175,
+    "start": 537.38,
+    "end": 539.26,
+    "text": "and authorized security programs."
+  },
+  {
+    "id": 176,
+    "start": 539.7,
+    "end": 542.5,
+    "text": "Cyber security is a field built on trust,"
+  },
+  {
+    "id": 177,
+    "start": 543.0,
+    "end": 544.8,
+    "text": "and professional security researchers"
+  },
+  {
+    "id": 178,
+    "start": 544.8,
+    "end": 546.82,
+    "text": "are expected to respect that trust."
+  },
+  {
+    "id": 179,
+    "start": 547.34,
+    "end": 549.38,
+    "text": "So, let's bring everything together."
+  },
+  {
+    "id": 180,
+    "start": 549.88,
+    "end": 551.76,
+    "text": "Ethical hacking is about understanding"
+  },
+  {
+    "id": 181,
+    "start": 551.76,
+    "end": 553.64,
+    "text": "how digital systems can fail,"
+  },
+  {
+    "id": 182,
+    "start": 554.1,
+    "end": 555.14,
+    "text": "identifying weaknesses"
+  },
+  {
+    "id": 183,
+    "start": 555.14,
+    "end": 557.86,
+    "text": "before malicious attackers take advantage of them"
+  },
+  {
+    "id": 184,
+    "start": 557.86,
+    "end": 560.82,
+    "text": "and helping organizations build stronger security."
+  },
+  {
+    "id": 185,
+    "start": 561.2,
+    "end": 563.28,
+    "text": "It combines networking, programming,"
+  },
+  {
+    "id": 186,
+    "start": 563.7,
+    "end": 565.66,
+    "text": "operating systems, problem solving,"
+  },
+  {
+    "id": 187,
+    "start": 566.12,
+    "end": 568.46,
+    "text": "analytical thinking, and responsible research."
+  },
+  {
+    "id": 188,
+    "start": 569.0,
+    "end": 570.98,
+    "text": "You don't need to become an expert overnight."
+  },
+  {
+    "id": 189,
+    "start": 571.52,
+    "end": 572.76,
+    "text": "Start with the fundamentals."
+  },
+  {
+    "id": 190,
+    "start": 573.4,
+    "end": 574.5,
+    "text": "Build small projects."
+  },
+  {
+    "id": 191,
+    "start": 575.06,
+    "end": 576.64,
+    "text": "Practice in safe environments."
+  },
+  {
+    "id": 192,
+    "start": 577.2,
+    "end": 579.54,
+    "text": "Understand the technology behind the tools."
+  },
+  {
+    "id": 193,
+    "start": 580.16,
+    "end": 582.16,
+    "text": "And most importantly, learn to think"
+  },
+  {
+    "id": 194,
+    "start": 582.16,
+    "end": 583.6,
+    "text": "like a security professional"
+  },
+  {
+    "id": 195,
+    "start": 583.6,
+    "end": 585.98,
+    "text": "rather than simply collecting hacking tools."
+  },
+  {
+    "id": 196,
+    "start": 585.98,
+    "end": 587.96,
+    "text": "Because the future of technology"
+  },
+  {
+    "id": 197,
+    "start": 587.96,
+    "end": 589.48,
+    "text": "depends not only on the people"
+  },
+  {
+    "id": 198,
+    "start": 589.48,
+    "end": 590.88,
+    "text": "who build digital systems,"
+  },
+  {
+    "id": 199,
+    "start": 591.2,
+    "end": 593.96,
+    "text": "but also on the people who know how to protect them."
+  },
+  {
+    "id": 200,
+    "start": 594.38,
+    "end": 596.18,
+    "text": "If you're interested in cyber security,"
+  },
+  {
+    "id": 201,
+    "start": 596.56,
+    "end": 598.44,
+    "text": "ethical hacking, software development,"
+  },
+  {
+    "id": 202,
+    "start": 598.72,
+    "end": 600.28,
+    "text": "and AI-powered technology,"
+  },
+  {
+    "id": 203,
+    "start": 600.66,
+    "end": 601.64,
+    "text": "subscribe to the channel."
+  },
+  {
+    "id": 204,
+    "start": 601.9,
+    "end": 603.5,
+    "text": "We're going to explore these subjects"
+  },
+  {
+    "id": 205,
+    "start": 603.5,
+    "end": 605.68,
+    "text": "step-by-step from the fundamentals"
+  },
+  {
+    "id": 206,
+    "start": 605.68,
+    "end": 607.3,
+    "text": "to more advanced concepts."
+  },
+  {
+    "id": 207,
+    "start": 607.96,
+    "end": 609.08,
+    "text": "I'll see you in the next video."
+  }
+]

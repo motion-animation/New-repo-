@@ -1,0 +1,12 @@
+{
+  "name": "ethical-hacking-4k-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic 4K HTML5/CSS3/Vanilla JS motion-graphics renderer for GitHub Actions",
+  "scripts": {
+    "capture": "node scripts/capture_frames.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.11.1"
+  }
+}
