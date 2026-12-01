@@ -9,38 +9,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../editorial.css" />
 </head>
-<body>
-  <main id="viewport">
+<body style="background:#F5F4EF;color:#141413;">
+  <main id="viewport" style="background:#F5F4EF;color:#141413;">
     <div class="dot-grid"></div>
     <div class="orb-1"></div>
     <div class="orb-2"></div>
     <div class="film-grain"></div>
 
-    <div id="corner-brand">
+    <div id="corner-brand" style="color:#6B6A65;">
       <svg width="42" height="42" viewBox="0 0 24 24" fill="none" style="color:#D97757;"><path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="currentColor"/></svg>
       <span>ETHICAL HACKING</span>
     </div>
-    <div id="corner-scene-label">01 / THE STAKES</div>
+    <div id="corner-scene-label" style="color:#6B6A65;">01 / THE STAKES</div>
 
     <div id="camera-rig" class="camera-rig">
       
-        <div id="hero-wrap" style="text-align:center;max-width:2700px;padding:0 120px;">
-          <div id="emblem" style="margin:0 auto 72px;width:180px;height:180px;border-radius:48px;background:#FFFFFF;border:2px solid rgba(20,20,19,0.10);display:flex;align-items:center;justify-content:center;" class="shadow-editorial">
-            <svg width="88" height="88" viewBox="0 0 24 24" fill="none" stroke="#D97757" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+        <div style="text-align:center;max-width:2700px;">
+          <div style="margin:0 auto 64px;width:190px;height:190px;border-radius:52px;background:#FFFFFF;border:2px solid rgba(20,20,19,0.10);display:flex;align-items:center;justify-content:center;" class="shadow-editorial">
+            <svg id="spin-icon" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#D97757" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
           </div>
-          <div style="overflow:hidden;"><h1 id="h1-a" class="serif" style="font-size:190px;line-height:1.02;letter-spacing:-0.02em;color:#141413;font-weight:400;">What is ethical hacking?</h1></div>
-          <div style="overflow:hidden;margin-top:12px;"><h1 id="h1-b" class="serif" style="font-size:180px;line-height:1.05;font-style:italic;color:#D97757;font-weight:400;">Personal Breach to Enterprise Scale</h1></div>
-          <p id="sub-p" style="margin:58px auto 0;font-size:52px;color:#6B6A65;max-width:1900px;line-height:1.35;">Personal Breach to Enterprise Scale</p>
+          <h1 class="serif" style="font-size:204px;line-height:1.0;color:#141413;font-weight:400;">What is ethical hacking?</h1>
+          <h1 class="serif" style="font-size:188px;line-height:1.05;font-style:italic;color:#D97757;font-weight:400;margin-top:12px;">Cybersecurity From Zero</h1>
+          <svg width="920" height="24" viewBox="0 0 920 24" style="margin-top:44px;"><path id="underline-draw" d="M 10 12 Q 460 2 910 12" fill="none" stroke="#D97757" stroke-width="6" stroke-linecap="round" stroke-dasharray="920" stroke-dashoffset="920"/></svg>
         </div>
     </div>
 
-    <div id="captions-wrap">
-      <p id="caption-text" style="opacity:0;"></p>
-    </div>
-
-    <div id="progress-track">
-      <div id="video-progress-bar" style="width:0%;"></div>
-    </div>
+    <div id="captions-wrap"><p id="caption-text" style="opacity:0;"></p></div>
+    <div id="progress-track"><div id="video-progress-bar" style="width:0%;background:#D97757;"></div></div>
   </main>
 
   <script>
@@ -48,8 +43,6 @@
     const CHUNK_END = 6.09;
     const TOTAL_DUR = 609.1;
     const SUBS = [{"id": 1, "start": 0.0, "end": 1.76, "text": "What is ethical hacking?"}, {"id": 2, "start": 2.52, "end": 4.98, "text": "Understanding cyber security from zero."}, {"id": 3, "start": 5.52, "end": 11.28, "text": "Imagine waking up one morning and discovering that your email account has been accessed by someone else."}];
-    const CMD_TEXT = "ssh: unauthorized login detected on mail-gateway";
-    const LAYOUT = 0;
     const DIR = 1;
 
     const clamp = (v, a=0, b=1) => Math.max(a, Math.min(b, v));
@@ -63,47 +56,55 @@
       const p = clamp(localT / dur);
       const e = easeInOut(p);
 
-      // Progress bar
       document.getElementById('video-progress-bar').style.width = ((globalTime / TOTAL_DUR) * 100).toFixed(2) + '%';
 
-      // Smooth 3D Camera Motion
       const rig = document.getElementById('camera-rig');
-      if (LAYOUT === 1) {
-        const rx = lerp(10, 6, e) + Math.sin(localT * 1.1) * 0.8;
-        const ry = lerp(-9 * DIR, 5 * DIR, e) + Math.cos(localT * 0.9) * 0.8;
-        rig.style.transform = `scale(${lerp(0.95, 1.02, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-        const typed = document.getElementById('typed-cmd');
-        if (typed) {
-          const chars = Math.floor(clamp(localT / 3.2) * CMD_TEXT.length);
-          typed.textContent = CMD_TEXT.slice(0, chars);
-        }
-      } else if (LAYOUT === 2) {
-        const rx = lerp(7, 4, e);
-        const ry = lerp(8 * DIR, -6 * DIR, e);
-        rig.style.transform = `scale(${lerp(0.96, 1.03, e).toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-        const line = document.getElementById('spline-line');
-        if (line) line.setAttribute('stroke-dashoffset', String(lerp(1400, 0, easeOut(localT / 2.2))));
-        const pop = document.getElementById('pop-dark');
-        if (pop) {
-          const pe = easeOut(localT / 0.7);
-          pop.style.opacity = String(pe);
-          pop.style.transform = `translate3d(0, ${(Math.sin(localT * 1.8) * 8).toFixed(1)}px, 0) scale(${lerp(0.9, 1.0, pe).toFixed(4)})`;
-        }
-      } else if (LAYOUT === 3) {
-        rig.style.transform = `scale(${lerp(0.97, 1.02, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.2) * 6).toFixed(1)}px, 0)`;
-        ['p1','p2','p3'].forEach((id, idx) => {
-          const el = document.getElementById(id);
-          if (el) {
-            const ce = easeOut((localT - idx * 0.25) / 0.6);
-            el.style.opacity = String(ce);
-            el.style.transform = `translate3d(0, ${(lerp(40, 0, ce) + Math.sin(localT * 1.5 + idx) * 6).toFixed(1)}px, 0)`;
-          }
-        });
-      } else {
-        rig.style.transform = `scale(${lerp(0.97, 1.04, e).toFixed(4)}) translate3d(0, ${(Math.sin(localT * 1.1) * 8).toFixed(1)}px, 0)`;
+      rig.style.transform = `scale(${lerp(0.97, 1.03, e).toFixed(4)}) rotateY(${(Math.sin(localT * 0.7) * 2.5 * DIR).toFixed(2)}deg) translate3d(0, ${(Math.sin(localT * 1.1) * 8).toFixed(1)}px, 0)`;
+
+      const ul = document.getElementById('underline-draw');
+      if (ul) ul.setAttribute('stroke-dashoffset', String(lerp(920, 0, easeOut(localT / 1.4))));
+
+      const shackle = document.getElementById('lock-shackle');
+      if (shackle) shackle.setAttribute('transform', `translate(0, ${lerp(0, -3.5, easeOut(localT / 0.6)).toFixed(2)})`);
+
+      const r1 = document.getElementById('radar-r1');
+      if (r1) r1.setAttribute('r', String(110 + (localT * 45) % 90));
+
+      const pkt = document.getElementById('pkt-dot');
+      if (pkt) {
+        const pt = (localT % 2.4) / 2.4;
+        pkt.setAttribute('cx', String(lerp(120, 680, pt)));
+        pkt.setAttribute('cy', String(pt < 0.5 ? lerp(280, 110, pt * 2) : lerp(110, 280, (pt - 0.5) * 2)));
       }
 
-      // Captions
+      const arm = document.getElementById('radar-arm');
+      if (arm) {
+        const ang = (localT * 95) * Math.PI / 180;
+        arm.setAttribute('x2', String(200 + Math.cos(ang) * 165));
+        arm.setAttribute('y2', String(200 + Math.sin(ang) * 165));
+      }
+
+      const beam = document.getElementById('scale-beam');
+      if (beam) beam.setAttribute('transform', `rotate(${(Math.sin(localT * 1.4) * 5).toFixed(2)} 200 110)`);
+
+      const line = document.getElementById('spline-line');
+      if (line) line.setAttribute('stroke-dashoffset', String(lerp(1400, 0, easeOut(localT / 2.2))));
+
+      const typed = document.getElementById('typed-cmd');
+      if (typed) {
+        const full = typed.dataset.cmd || '';
+        typed.textContent = full.slice(0, Math.floor(clamp(localT / 2.6) * full.length));
+      }
+
+      for (let k = 0; k < 4; k++) {
+        const fc = document.getElementById('fan-' + k);
+        if (fc) {
+          const fe = easeOut((localT - k * 0.18) / 0.5);
+          fc.style.opacity = String(fe);
+          fc.style.transform = `rotate(${((k - 1.5) * 4 * fe).toFixed(1)}deg) translate3d(0, ${(Math.sin(localT * 1.5 + k) * 10).toFixed(1)}px, 0)`;
+        }
+      }
+
       const cap = document.getElementById('caption-text');
       let cur = null;
       for (const s of SUBS) {
