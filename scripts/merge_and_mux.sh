@@ -118,9 +118,9 @@ rm -f output/_vo.wav output/_sfx_*.wav output/_master_audio.wav
 
 # 4. Generate mobile-friendly 360p preview for phone review
 ffmpeg -y -i output/final_4k.mp4 \
-  -vf "scale=640:360:flags=lanczos" \
-  -c:v libx264 -preset fast -crf 24 -pix_fmt yuv420p \
+  -vf "scale=1280:720:flags=lanczos" \
+  -c:v libx264 -preset fast -crf 18 -pix_fmt yuv420p \
   -c:a aac -b:a 128k -movflags +faststart \
-  output/preview_360p.mp4
+  output/preview_720p_hd.mp4
 
-ls -lh output/final_4k.mp4 output/preview_360p.mp4
+ls -lh output/final_4k.mp4 output/preview_720p_hd.mp4
